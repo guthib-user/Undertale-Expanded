@@ -1,0 +1,8 @@
+# Keep local game copies, exports, tools, and playtest saves out of Git.
+/build/
+/tools-local/
+/private/
+game.unx
+data.win
+*.zip
+__pycache__/
