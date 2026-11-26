@@ -1,0 +1,162 @@
+{
+  "rules": [
+    {"id": "pap.normal", "actor": "papyrus", "occasion": "door", "needs": [], "priority": 0, "action": "offer_visit", "cue": "ordinary_greeting"},
+    {"id": "pap.boundary", "actor": "papyrus", "occasion": "door", "needs": ["persisted_after_warning"], "priority": 20, "action": "decline_visit", "cue": "short_pause_at_door"},
+    {"id": "und.on_duty", "actor": "undyne", "occasion": "meet", "needs": [], "priority": 0, "action": "continue_duty", "cue": "normal_stance"},
+    {"id": "und.report", "actor": "undyne", "occasion": "meet", "needs": ["visit_declined"], "priority": 10, "action": "ask_about_visit", "cue": "turn_toward_human"},
+    {"id": "und.absence", "actor": "undyne", "occasion": "meet", "needs": ["missed_meeting", "unanswered_call"], "priority": 30, "action": "look_for_papyrus", "cue": "cut_short_speech", "subjects": {"missed_meeting": "papyrus", "unanswered_call": "papyrus"}},
+    {"id": "nap.early", "actor": "napstablook", "occasion": "floor_farewell", "needs": [], "priority": 0, "action": "ordinary_farewell", "cue": "ordinary_writer"},
+    {"id": "nap.stayed", "actor": "napstablook", "occasion": "floor_farewell", "needs": ["shared_floor_music"], "priority": 10, "action": "acknowledge_shared_listening", "cue": "quiet_farewell"},
+    {"id": "minor.normal", "actor": "local_witness", "occasion": "street", "needs": [], "priority": 0, "action": "continue_errand", "cue": "idle"},
+    {"id": "minor.danger", "actor": "local_witness", "occasion": "street", "needs": ["saw_attack"], "priority": 10, "action": "seek_cover", "cue": "retreat"},
+    {"id": "minor.kin", "actor": "local_witness", "occasion": "street", "needs": ["saw_attack", "recognized_family"], "priority": 20, "action": "call_for_help", "cue": "rush_toward_family"},
+    {"id": "neighbor.errand", "actor": "neighbor", "occasion": "pass", "needs": [], "priority": 0, "action": "carry_on", "cue": "idle"},
+    {"id": "neighbor.injury", "actor": "neighbor", "occasion": "pass", "needs": ["visible_injury"], "priority": 10, "action": "offer_a_seat", "cue": "move_chair"},
+    {"id": "neighbor.noise", "actor": "neighbor", "occasion": "pass", "needs": ["pained_sound"], "priority": 5, "action": "ask_if_someone_needs_help", "cue": "turn_toward_door", "subjects": {"pained_sound": "unknown_voice"}},
+    {"id": "neighbor.guarded_aid", "actor": "neighbor", "occasion": "pass", "needs": ["visible_injury", "threatening_expression"], "priority": 20, "action": "offer_help_from_a_distance", "cue": "leave_space"},
+    {"id": "neighbor.gift", "actor": "neighbor", "occasion": "pass", "needs": ["visible_injury", "returned_tool"], "priority": 15, "action": "offer_healing_item", "cue": "hold_out_item"}
+  ],
+  "cases": [
+    {
+      "id": "spared_and_cordial",
+      "events": [
+        {"id": "e1", "kind": "decide", "actor": "papyrus", "occasion": "door", "subject": "human"},
+        {"id": "e2", "kind": "decide", "actor": "undyne", "occasion": "meet", "subject": "human"}
+      ],
+      "expect": ["offer_visit", "continue_duty"]
+    },
+    {
+      "id": "refusal_stays_private",
+      "events": [
+        {"id": "e1", "kind": "observe", "fact": "persisted_after_warning", "witnesses": ["papyrus"], "subject": "human"},
+        {"id": "e2", "kind": "decide", "actor": "papyrus", "occasion": "door", "subject": "human"},
+        {"id": "e3", "kind": "observe", "fact": "visit_declined", "witnesses": ["papyrus"], "subject": "human"},
+        {"id": "e4", "kind": "contact", "speaker": "papyrus", "listener": "undyne"},
+        {"id": "e5", "kind": "decide", "actor": "undyne", "occasion": "meet", "subject": "human"}
+      ],
+      "expect": ["decline_visit", "continue_duty"]
+    },
+    {
+      "id": "report_delivered",
+      "events": [
+        {"id": "e1", "kind": "observe", "fact": "persisted_after_warning", "witnesses": ["papyrus"], "subject": "human"},
+        {"id": "e2", "kind": "decide", "actor": "papyrus", "occasion": "door", "subject": "human"},
+        {"id": "e3", "kind": "observe", "fact": "visit_declined", "witnesses": ["papyrus"], "subject": "human"},
+        {"id": "e4", "kind": "contact", "speaker": "papyrus", "listener": "undyne"},
+        {"id": "e5", "kind": "tell", "speaker": "papyrus", "listener": "undyne", "fact": "visit_declined", "subject": "human"},
+        {"id": "e6", "kind": "decide", "actor": "undyne", "occasion": "meet", "subject": "human"}
+      ],
+      "expect": ["decline_visit", "ask_about_visit"]
+    },
+    {
+      "id": "missing_friend_outranks_gossip",
+      "events": [
+        {"id": "e1", "kind": "observe", "fact": "visit_declined", "witnesses": ["papyrus"], "subject": "human"},
+        {"id": "e2", "kind": "contact", "speaker": "papyrus", "listener": "undyne"},
+        {"id": "e3", "kind": "tell", "speaker": "papyrus", "listener": "undyne", "fact": "visit_declined", "subject": "human"},
+        {"id": "e4", "kind": "observe", "fact": "missed_meeting", "witnesses": ["undyne"], "subject": "papyrus"},
+        {"id": "e5", "kind": "observe", "fact": "unanswered_call", "witnesses": ["undyne"], "subject": "papyrus"},
+        {"id": "e6", "kind": "decide", "actor": "undyne", "occasion": "meet", "subject": "human"}
+      ],
+      "expect": ["look_for_papyrus"]
+    },
+    {
+      "id": "missed_call_alone",
+      "events": [
+        {"id": "e1", "kind": "observe", "fact": "unanswered_call", "witnesses": ["undyne"], "subject": "papyrus"},
+        {"id": "e2", "kind": "decide", "actor": "undyne", "occasion": "meet", "subject": "human"}
+      ],
+      "expect": ["continue_duty"]
+    },
+    {
+      "id": "home_leave_early",
+      "events": [
+        {"id": "e1", "kind": "decide", "actor": "napstablook", "occasion": "floor_farewell", "subject": "human"}
+      ],
+      "expect": ["ordinary_farewell"]
+    },
+    {
+      "id": "home_listen_together",
+      "events": [
+        {"id": "e1", "kind": "observe", "fact": "shared_floor_music", "witnesses": ["napstablook"], "subject": "human"},
+        {"id": "e2", "kind": "decide", "actor": "napstablook", "occasion": "floor_farewell", "subject": "human"}
+      ],
+      "expect": ["acknowledge_shared_listening"]
+    },
+    {
+      "id": "someone_else_listened",
+      "events": [
+        {"id": "e1", "kind": "observe", "fact": "shared_floor_music", "witnesses": ["napstablook"], "subject": "visitor"},
+        {"id": "e2", "kind": "decide", "actor": "napstablook", "occasion": "floor_farewell", "subject": "human"}
+      ],
+      "expect": ["ordinary_farewell"]
+    },
+    {
+      "id": "one_unknown_victim",
+      "events": [
+        {"id": "e1", "kind": "observe", "fact": "saw_attack", "witnesses": ["local_witness"], "subject": "monster_a"},
+        {"id": "e2", "kind": "decide", "actor": "local_witness", "occasion": "street", "subject": "monster_a"}
+      ],
+      "expect": ["seek_cover"]
+    },
+    {
+      "id": "another_unknown_victim",
+      "events": [
+        {"id": "e1", "kind": "observe", "fact": "saw_attack", "witnesses": ["local_witness"], "subject": "monster_b"},
+        {"id": "e2", "kind": "decide", "actor": "local_witness", "occasion": "street", "subject": "monster_b"}
+      ],
+      "expect": ["seek_cover"]
+    },
+    {
+      "id": "recognized_relative",
+      "events": [
+        {"id": "e1", "kind": "observe", "fact": "saw_attack", "witnesses": ["local_witness"], "subject": "monster_b"},
+        {"id": "e2", "kind": "observe", "fact": "recognized_family", "witnesses": ["local_witness"], "subject": "monster_b"},
+        {"id": "e3", "kind": "decide", "actor": "local_witness", "occasion": "street", "subject": "monster_b"}
+      ],
+      "expect": ["call_for_help"]
+    },
+    {
+      "id": "visible_injury",
+      "events": [
+        {"id": "e1", "kind": "perceive", "cast": {"human": {"zone": "hall", "channels": []}, "neighbor": {"zone": "counter", "channels": ["sight", "sound"]}}, "ports": [["hall", "counter", "sight"], ["hall", "counter", "sound"]], "cues": [{"emitter": "human", "channel": "sight", "fact": "visible_injury", "subject": "human"}, {"emitter": "human", "channel": "sound", "fact": "pained_sound", "subject": "unknown_voice"}]},
+        {"id": "e2", "kind": "decide", "actor": "neighbor", "occasion": "pass", "subject": "human"}
+      ],
+      "expect": ["offer_a_seat"]
+    },
+    {
+      "id": "only_a_sound",
+      "events": [
+        {"id": "e1", "kind": "perceive", "cast": {"human": {"zone": "hall", "channels": []}, "neighbor": {"zone": "counter", "channels": ["sight", "sound"]}}, "ports": [["hall", "counter", "sound"]], "cues": [{"emitter": "human", "channel": "sight", "fact": "visible_injury", "subject": "human"}, {"emitter": "human", "channel": "sound", "fact": "pained_sound", "subject": "unknown_voice"}]},
+        {"id": "e2", "kind": "decide", "actor": "neighbor", "occasion": "pass", "subject": "human"}
+      ],
+      "expect": ["ask_if_someone_needs_help"]
+    },
+    {
+      "id": "closed_door",
+      "events": [
+        {"id": "e1", "kind": "perceive", "cast": {"human": {"zone": "hall", "channels": []}, "neighbor": {"zone": "counter", "channels": ["sight", "sound"]}}, "ports": [], "cues": [{"emitter": "human", "channel": "sight", "fact": "visible_injury", "subject": "human"}, {"emitter": "human", "channel": "sound", "fact": "pained_sound", "subject": "unknown_voice"}, {"emitter": "human", "channel": "sight", "fact": "threatening_expression", "subject": "human"}]},
+        {"id": "e2", "kind": "decide", "actor": "neighbor", "occasion": "pass", "subject": "human"}
+      ],
+      "expect": ["carry_on"]
+    },
+    {
+      "id": "fear_and_concern",
+      "events": [
+        {"id": "e1", "kind": "perceive", "cast": {"human": {"zone": "hall", "channels": []}, "neighbor": {"zone": "counter", "channels": ["sight", "sound"]}}, "ports": [["hall", "counter", "sight"], ["hall", "counter", "sound"]], "cues": [{"emitter": "human", "channel": "sight", "fact": "visible_injury", "subject": "human"}, {"emitter": "human", "channel": "sound", "fact": "pained_sound", "subject": "unknown_voice"}, {"emitter": "human", "channel": "sight", "fact": "threatening_expression", "subject": "human"}]},
+        {"id": "e2", "kind": "decide", "actor": "neighbor", "occasion": "pass", "subject": "human"}
+      ],
+      "expect": ["offer_help_from_a_distance"]
+    },
+    {
+      "id": "favor_recalled_when_help_is_needed",
+      "events": [
+        {"id": "favor", "kind": "observe", "witnesses": ["neighbor"], "fact": "returned_tool", "subject": "human"},
+        {"id": "leave", "kind": "scene"},
+        {"id": "e1", "kind": "perceive", "cast": {"human": {"zone": "hall", "channels": []}, "neighbor": {"zone": "counter", "channels": ["sight", "sound"]}}, "ports": [["hall", "counter", "sight"], ["hall", "counter", "sound"]], "cues": [{"emitter": "human", "channel": "sight", "fact": "visible_injury", "subject": "human"}, {"emitter": "human", "channel": "sound", "fact": "pained_sound", "subject": "unknown_voice"}]},
+        {"id": "e2", "kind": "decide", "actor": "neighbor", "occasion": "pass", "subject": "human"}
+      ],
+      "expect": ["offer_healing_item"]
+    }
+  ]
+}

@@ -7,6 +7,8 @@ This project explores how witnessed actions, private memories, and reports can c
 - [Creative rules](Undertale_Creative_Rules.md) records the owner's current direction.
 - [Vision brief](Undertale_Vision_Brief.md) describes the intended player experience.
 - [Execution plan](Undertale_Execution_Plan.md) outlines integration, scene authoring, and playtesting.
+- [Design and Creative Direction](DCD/README.md) contains the interaction model, relationship atlas, character dossiers, progression and performance direction.
+- [Technical Implementation Guides](TIGs/README.md) contains the execution queue, native hook maps, runtime contracts, test matrix and offline release procedure.
 
 ## Run the decision prototype
 
@@ -14,6 +16,10 @@ This project explores how witnessed actions, private memories, and reports can c
 python3 undertale_reaction_lab.py --demo
 python3 undertale_reaction_lab.py --check
 python3 undertale_reaction_lab.py --play
+python3 undertale_reaction_lab.py --social
+python3 undertale_reaction_lab.py --explain missing_friend_outranks_gossip
+python3 gift_scene.py
+python3 -m unittest discover -s tests -v
 ```
 
 ## Native patch probe
@@ -29,3 +35,5 @@ mkdir -p build
 ```
 
 The expected source SHA-256 is `cd6dfa453ce9f1122cbd764921f9baa7f4289470717998a852b8f6ca8d6bb334`. The tracked project contains the patch source, prototype, and design documents. Keep local game archives, decompiled outputs, saves, and tool binaries in the ignored directories.
+
+The [Napstablook floor scene](TIGs/GameMaker/Linux-v1.08/Cast/Napstablook.md) now has a native conditional farewell. Its verifier builds a private archive, reopens it, checks the ordinary fallback and compares the unchanged control handler. Use the [build instructions](TIGs/GameMaker/Linux-v1.08/Build-and-Trace.md) to keep a verified copy for playtesting. The first Papyrus refusal, Undyne report and neighbor gift currently run in the offline lab.

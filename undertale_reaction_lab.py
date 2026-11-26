@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Offline behavior sketch for the Undertale reactive-world project.
 
-Run with --demo, --play, --check or --replay BOOKMARK.json.
+Run with --demo, --play, --check, --social, --explain CASE or --replay BOOKMARK.json.
 During --play, 'mark' captures the preceding decision and your design note.
 This developer tool uses abstract actions and original diagnostic descriptions.
 It does not read or modify Undertale or any of its saves.
@@ -190,7 +190,7 @@ def play():
             if name:
                 try:
                     bookmark(Path(name), actions, input("What should happen here? "))
-                    print("Bookmarked. Replay with --replay and this filename.")
+                    print(f"Bookmarked. Replay with --replay {name}")
                 except OSError as exc:
                     print(exc)
         elif action:
@@ -208,9 +208,19 @@ def main():
     group.add_argument("--play", action="store_true")
     group.add_argument("--replay", type=Path, metavar="FILE")
     group.add_argument("--demo", action="store_true", help="Show all six paths (default)")
+    group.add_argument("--social", action="store_true", help="Replay the authored character decision cases")
+    group.add_argument("--explain", metavar="CASE", help="Show the rule, evidence and missing facts for a social case")
     args = parser.parse_args()
     if args.check:
         check()
+        from social_model import run_cases
+        print(f"Passed {run_cases(verbose=False)} authored character cases.")
+    elif args.social:
+        from social_model import run_cases
+        run_cases()
+    elif args.explain:
+        from social_model import explain_case
+        print(json.dumps(explain_case(args.explain), indent=2))
     elif args.play:
         play()
     elif args.replay:
