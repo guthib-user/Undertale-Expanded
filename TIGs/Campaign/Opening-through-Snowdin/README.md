@@ -1,6 +1,6 @@
 # Implementing the opening through Snowdin
 
-**Build target** · Linux Steam Undertale 1.08, English catalogue, UndertaleModTool CLI 0.9.2.0. SHA-256 of the inspected game.unx is `cd6dfa453ce9f1122cbd764921f9baa7f4289470717998a852b8f6ca8d6bb334`. Sol owns the game patch and playtest. This packet specifies the change against a private decompilation of that build. The original execution plan remains the project roadmap.
+**Build target** · Linux Steam Undertale 1.08, English catalogue, UndertaleModTool CLI 0.9.2.0. SHA-256 of the inspected game.unx is `cd6dfa453ce9f1122cbd764921f9baa7f4289470717998a852b8f6ca8d6bb334`. Astra on High owns the framework and critical native work. The [first native campaign patch](../../GameMaker/Linux-v1.08/Cast/Toriel.md) implements two Toriel responses. Its live playtest is pending. This packet specifies the change against a private decompilation of that build. The original execution plan remains the project roadmap.
 
 Start a clean timeline at boot. Finish the chapter on the first eastward crossing from `room_fogroom` (81) into `room_water1` (82). Take the optional walk back for the visit, phone, shops, hidden encounters or social branches before crossing. Objects present on later visits have explicit gates. Hard Mode ends in the Ruins. The earlier draft’s layer names remain useful for design. Use the following boundaries when wiring events.
 

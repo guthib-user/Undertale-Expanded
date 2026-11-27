@@ -96,7 +96,7 @@ flowey.pap	Flowey	baseline	1	1	Knows Papyrus and how he responds to encouragemen
 flowey.prior	Flowey	exception	0	1	Observed earlier eligible timeline through native Flowey-specific history. An unobserved mod branch never enters this field.	node.flowey.history	D089
 vendor.paid	Nice Cream Guy	run	0	1	A local ordinary sale of item 17 debited 15G and actually inserted the item.	node.vendor.paid	D083
 flowey.firstmiss	Flowey	target	0	1	Watched the first opening pellet wave miss and addressed this human about it.	page.307.SCR_TEXT_3524	D090
-tor.dummy	Toriel	run	0	1	Personally witnessed the scripted practice dummy conversation.	page.fight.obj_dummymonster_447	D091
+tor.dummy	Toriel	run	0	1	Personally witnessed the scripted practice dummy conversation.	page.fight.obj_dummymonster_447	D091;D120
 tor.danger	Toriel	run	0	1	Delivered an actual warning at the basement stairs.	page.38.obj_torieltrigger8_78	D092
 pap.seenpaper	Papyrus	run	0	1	Personally saw Frisk stop for the paper puzzle.	page.55.obj_papyrus3_245	D093
 nap.patient	Napstablook	run	0	1	Experienced the patient smile during the Ruins battle.	page.fight.obj_napstablook_622	D094
@@ -125,3 +125,4 @@ inn.rest	Innkeeper	run	0	1	Personally greeted this guest when they returned from
 frisk.shed	Frisk	run	0	1	Personally inspected the small bed during a shed visit.	page.75.obj_doggiebed_98	D117
 pap.bones	Papyrus	run	0	1	Identified a box of attacks he actually used in his battle.	page.77.obj_bonebox_64	D118
 tor.flavor	Toriel	run	0	1	Spoke to this human about their preference during her second ingredient call.	page.15.obj_torielcall3_96	D119
+home.urgent	Toriel	interaction	0	1	Current Home arrival selected the pre-heal urgent injury response. Clear on entering or leaving the greeting.	node.home.urgent	D091

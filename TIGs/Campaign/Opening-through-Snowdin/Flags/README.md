@@ -5,7 +5,7 @@
 | Column | Implementation meaning |
 |---|---|
 | key / owner | Stable identifier and the person/group whose experience it records. A buyer's own memory and the seller's memory of the same event have different owners. |
-| lifetime | `baseline` initializes immutable pre-story relationships. `run` follows the native slot. `target` follows an encounter actor for this battle. `exception` comes only from the named character’s native exceptional channel. |
+| lifetime | `baseline` initializes immutable pre-story relationships. `run` follows the native slot. `target` follows an encounter actor for this battle. `interaction` resets for each admitted scene and is excluded from saves. `exception` comes only from the named character’s native exceptional channel. |
 | initial / cap | Inclusive integer range 0..cap. The chapter's mod records are booleans. Use the accumulated set of distinct resolved incidents for escalation. Duplicate frames or repeated display of one incident never count as distinct. |
 | writes_after_delivery | Stable native events or dialogue IDs that can write the value. Inventory success, scene admission and source-only evidence have their exact commit points in [scripted scenes](../Execution/Scripted-Cascades.md). |
 | dialogue_readers | All English rows that consult this key. Scene admission, persistence and future reserved uses are described in the guides. |

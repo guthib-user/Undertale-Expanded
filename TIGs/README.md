@@ -13,7 +13,9 @@ python3 -m unittest discover -s tests -v
 
 Use the [campaign implementation guide](Campaign/Opening-through-Snowdin/README.md) for this slice. Its room passes, original dialogue, native selectors, flag sheet and playtest controls give the steps for implementing the specified changes. The packets below provide the shared engine and earlier prototypes.
 
-## What Sol can pick up
+The [Toriel native example](GameMaker/Linux-v1.08/Cast/Toriel.md) implements a witnessed memory, an injury-sensitive response and a one-key save trailer. Compilation and off-engine replay have passed. Live playthrough is pending.
+
+## Implementation packets
 
 Pick the first packet whose prerequisites are satisfied. Each row ends in an observable result. Commit the native hook, its fixture, and its failure control together.
 
@@ -22,7 +24,7 @@ Pick the first packet whose prerequisites are satisfied. Each row ends in an obs
 | 01. Perception at a room boundary | [Room perception](Runtime/Knowledge/Room-Perception.md), [evidence](Runtime/Knowledge/Events-and-Evidence.md) | Feed a staged native sight/sound snapshot to the adapter; match the four room fixtures | Spatial and report logic runnable in lab. Native room adapter pending |
 | 02. Play the floor farewell | [Build and trace](GameMaker/Linux-v1.08/Build-and-Trace.md), [Napstablook](GameMaker/Linux-v1.08/Cast/Napstablook.md) | Obtain both EN outcomes plus JA fallback in a private launch; verify following room | English native branch compiled and reopened. Screen/audio checks pending |
 | 03. Papyrus hears and sets a boundary | [Papyrus native guide](GameMaker/Linux-v1.08/Cast/Papyrus.md) and [selection](Runtime/Decisions/Selection-and-Effects.md) | Heard/ignored branch in battle, readable choice, refusal releases input at the door | Replay and native doorstep diagnostic exist. Full native branch pending |
-| 04. Bind the timeline | [Save/load](Runtime/Persistence/Save-Load-Reset.md) | Two saves with identical apparent progress and distinct memories restore correctly across interrupted writes | Linux text-slot binding specified in the campaign adapter. Native round-trip pending |
+| 04. Bind the timeline | [Save/load](Runtime/Persistence/Save-Load-Reset.md) | Two saves with identical apparent progress and distinct memories restore correctly across interrupted writes | One Toriel fact compiled and replayed off-engine. In-game save/load and additional keys pending |
 | 05. Deliver a private report | 03 + 04, [Undyne](GameMaker/Linux-v1.08/Cast/Undyne.md) | One permitted report changes an eligible meeting without advancing the letter sequence | Replay active. Native delivery pending |
 | 06. A reason to look for Papyrus | 04, [expectations](Runtime/Scheduling/Expectations-and-Absence.md) | Same concern after a benign delay and an unknown death; no duplicate after backtracking | Selection in lab. Clock/attendance producer specified |
 | 07. A favor comes back as a real gift | 01 + 04, [world effects](GameMaker/Progression/World-Effects.md) | Full bag defers the gift, freeing a slot permits collection exactly once | Offline transaction runnable. Native inventory integration pending |

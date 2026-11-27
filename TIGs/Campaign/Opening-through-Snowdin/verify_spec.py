@@ -56,7 +56,7 @@ def check(dump=None, refresh=False):
 
     for key, flag in flags.items():
         valid_value(key, int(flag["initial"]))
-        require(flag["lifetime"] in {"baseline", "run", "target", "exception"}, key)
+        require(flag["lifetime"] in {"baseline", "run", "target", "exception", "interaction"}, key)
         require(bool(flag["owner"].strip()) and bool(flag["meaning"].strip()), key)
     relationships = read_rows("Bindings/Relationships.tsv")
     directed = set()

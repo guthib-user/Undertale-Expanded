@@ -89,7 +89,7 @@ D087	node.snowman.return	Snowman	snowman.received=1&frisk.piece=1	10	Oh, hello a
 D088	node.spider.post	Narrator	spider.buyer=1&spider.dispatch=0	10	(A spider folds a receipt eight times. Another slips it under one arm and sets off.)	turn	spider.dispatch=1	native
 D089	page.43.obj_floweytrigger2_197	Flowey	flowey.prior=1	30	You let her go once. Were you waiting to see if she would do the same for you?	still	-	native
 D090	page.307.SCR_TEXT_3528	Flowey	flowey.firstmiss=1	30	Gosh, you sure move fast when you know where they are going. Want me to stand still for YOUR turn?	firm	-	native
-D091	page.31.obj_torieltrigger5_194	Toriel	tor.dummy=1	30	You introduced yourself so nicely to the dummy. Would you care to meet someone who can offer you a chair?	warm	-	native
+D091	page.31.obj_torieltrigger5_194	Toriel	tor.dummy=1&home.urgent=0	30	You introduced yourself so nicely to the dummy. Would you care to meet someone who can offer you a chair?	warm	-	native
 D092	page.38.obj_torieltrigger9_82	Toriel	tor.danger=1	30	I have asked you to go upstairs. I know you heard me. I would like to know why you came back.	firm	-	native
 D093	page.60.obj_papyrus4_212	Papyrus	pap.seenpaper=1&pap.brother=1	10	SANS USED ONE SHEET OF PAPER. I HAVE USED AN ENTIRE MACHINE. THIS SHOULD GIVE YOU SOME IDEA OF THE PUZZLE.	proud	-	native
 D094	page.22.obj_napstablook2_61	Napstablook	nap.patient=1	30	oh... the patient one. good. this might take a while...	still	-	native
@@ -118,3 +118,4 @@ D116	page.71.obj_townnpc_innlady_199	Innkeeper	inn.rest=1	25	Back so soon? At th
 D117	page.75.obj_chewtoy_98	Narrator	frisk.shed=1	10	(Between this and the bed, you can make a fairly good guess about the guest list.)	inherit	-	native
 D118	page.77.obj_bonebox_66	Papyrus	pap.bones=1	10	I KEEP THEM IN ORDER OF DIFFICULTY. FOR ME. THEY ARE VERY DIFFICULT TO PACK.	proud	-	native
 D119	page.15.obj_torielcall4_91	Toriel	tor.flavor=1	25	I did write your answer down. This is a different question. There is room on the paper.	warm	-	native
+D120	page.31.obj_torieltrigger5_189	Toriel	tor.dummy=1	30	Here. Squeeze my hand. I can do the talking this time.	warm	-	native

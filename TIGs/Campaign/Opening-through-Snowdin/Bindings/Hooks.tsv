@@ -157,3 +157,4 @@ page.77.obj_bonebox_64	77	gml_Object_obj_bonebox_Alarm_0	"scr_gettext(""obj_bone
 page.77.obj_bonebox_66	77	gml_Object_obj_bonebox_Alarm_0	"scr_gettext(""obj_bonebox_66"""	12	e49a9453a4ef8f34f0aff834d51cfc8be7b19280317836744f2088265838e242
 page.15.obj_torielcall3_96	15	gml_Object_obj_torielcall3_Collision_1576	"scr_gettext(""obj_torielcall3_96"""	21	875dd44ddbcd14b14eac6c20359e735c31d75fbefe5fded3ab28a03ed5fc5e0d
 page.15.obj_torielcall4_91	15	gml_Object_obj_torielcall4_Collision_1576	"scr_gettext(""obj_torielcall4_91"""	10	960f6b59fe6c30b814ad4b9b50d474afe3e7a1ccefdd61518a2234df8d131ed4
+node.home.urgent	31	gml_Object_obj_torieltrigger5_Step_0	"scr_gettext(""obj_torieltrigger5_189"""	45	7f9960da71e46e755b6b211816ef375b5d6968b33e4dcaa27ce25dcdd07a7750
