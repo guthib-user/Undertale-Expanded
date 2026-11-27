@@ -4,6 +4,10 @@ The [opening through Snowdin handoff](TIGs/Campaign/Opening-through-Snowdin/READ
 
 This project explores how witnessed actions, private memories, and reports can change the playable story in Undertale. The first scenario follows Papyrus's decision about inviting the human home and what Undyne can learn afterward.
 
+## Play the Linux chapter build
+
+The [opening-through-Snowdin playtest](TIGs/GameMaker/Linux-v1.08/Snowdin-Playtest.md) includes the launch command, exact player routes, rebuild instructions and verification record. It runs offline in a separate copy of an owned Steam Linux 1.08 installation.
+
 ## Project references
 
 - [Creative rules](Undertale_Creative_Rules.md) records the owner's current direction.
@@ -38,4 +42,4 @@ mkdir -p build
 
 The expected source SHA-256 is `cd6dfa453ce9f1122cbd764921f9baa7f4289470717998a852b8f6ca8d6bb334`. The tracked project contains the patch source, prototype, and design documents. Keep local game archives, decompiled outputs, saves, and tool binaries in the ignored directories.
 
-The [Napstablook floor scene](TIGs/GameMaker/Linux-v1.08/Cast/Napstablook.md) now has a native conditional farewell. Its verifier builds a private archive, reopens it, checks the ordinary fallback and compares the unchanged control handler. Use the [build instructions](TIGs/GameMaker/Linux-v1.08/Build-and-Trace.md) to keep a verified copy for playtesting. The first Papyrus refusal, Undyne report and neighbor gift currently run in the offline lab.
+The [Napstablook floor scene](TIGs/GameMaker/Linux-v1.08/Cast/Napstablook.md) now has a native conditional farewell. Its verifier builds a private archive, reopens it, checks the ordinary fallback and compares the unchanged control handler. Use the [build instructions](TIGs/GameMaker/Linux-v1.08/Build-and-Trace.md) to keep a verified copy for playtesting. The chapter build implements Papyrus’s refusal in-game. The longer Undyne report and neighbor-gift scenarios remain available in the offline lab.
