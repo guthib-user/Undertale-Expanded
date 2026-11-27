@@ -1,0 +1,28 @@
+observer	subject	recognized_as	basis	early_contact_or_read	requires_new_evidence_for
+Sans	Papyrus	brother and housemate	baseline:sans.brother	node.brothers.report	insult wording or apology
+Papyrus	Sans	brother and housemate	baseline:pap.brother	node.brothers.report	what the human said at Sans's station
+Toriel	Sans	familiar voice through the sealed door	baseline:tor.voice	page.4.obj_torinteractable7_83	face, name or job of the teller
+Sans	Toriel	familiar voice and person to whom he made a promise	baseline:sans.voice	node.sans.joke	face, name or title of the woman
+Papyrus	Flowey	flower friend who gives him advice	baseline:pap.flower	node.flower.visit	identity as Asriel, timeline awareness or private aims
+Flowey	Papyrus	individual whose motives and routines he already knows	baseline:flowey.pap	node.flower.report	this timeline's refusal and its actual cause
+Sans	flower described by Papyrus	whispering flower in his brother's account	later native SCR_TEXT_2485 and SCR_TEXT_2489	later	verified identity of the flower or observation of a visit
+Flowey	Toriel	known individual with differing outcomes under native timeline history	native obj_floweytrigger2_Create_0 and Step_0	node.flowey.history	a particular new private conversation at Home
+Toriel	human	young person personally met and cared for	native obj_torieltrigger5_Step_0	page.31.obj_torieltrigger5_189	who caused the injury
+Undyne	Papyrus	friend and trainee	native scr_papcall and later Undyne visit	later	reason for his absence, guilt or contents of a private argument
+Papyrus	Undyne	friend and trainer	native scr_papcall and later Undyne visit	later	what she privately told Alphys
+Dogaressa	Dogamy	spouse and fellow sentry	native obj_womandog_Alarm_6	node.dogs.wife	what he did before she was present
+Dogamy	Dogaressa	spouse and fellow sentry	native obj_mandog_Alarm_6	node.dogs.husband	what she did before he was present
+Dogaressa	Doggo	colleague expected at Grillby's	native obj_grillbynpc_womandog_97	page.73.obj_grillbynpc_womandog_97	cause of absence or culprit
+Dogamy	Greater Dog	regular expected at their gathering	native obj_grillbynpc_mandog_96	page.73.obj_grillbynpc_mandog_96	cause of absence or culprit
+Dogaressa	Sans	regular who feeds the dogs scraps	native obj_grillbynpc_womandog_92 and _93	native	his private promise beyond the sealed door
+Snowdrake's father	Snowdrake	son who wants an audience for his jokes	native obj_snowdrakedad_76 and _113	later	who laughed at the joke or killed his son
+Snowdrake	human	individual in the audience for this actual pun	own performance	page.fight.obj_snowdrake_560	what his father thinks today
+Napstablook	human	person recognized from the Ruins encounter	native obj_napstablook_Step_0 and authored receipt	page.22.obj_napstablook2_61	what the human did in a different battle
+Slime father	slime daughter	his child and participant in the local game	native townnpc_slimedad and townnpc_slimedaughter	node.dad.witness	who gave her the turn while he was elsewhere
+Monster Kid	slime daughter	participant in a particular local game	authored visit	node.kid.witness	a play decision made in Kid's absence
+Monster Kid	Undyne	admired hero	native Monster Kid dialogue	later	personal confidences or a two-way friendship
+Nice Cream Guy	human	customer who personally returned a wrapper	own stand and transaction	node.vendor.return	their battles or unseen item use
+Ruins spiders	later spiders	potential recipients of proof of purchase	authored physical courier	node.spider.post	delivery, reading or buyer identification
+Mad Dummy	training dummy	cousin who used the Ruins dummy	native obj_dummytrigger_226 and _246	later	objective truth of the later cousin's interpretation
+Undyne	Alphys	source of prior information about humans	native obj_undyneboss_599	later	an unseen event involving the present human
+Onionsan	Shyren	potential recognition by a recurring sound	authored proposal requiring future staging	future proposal	identity, friendship, death or attribution

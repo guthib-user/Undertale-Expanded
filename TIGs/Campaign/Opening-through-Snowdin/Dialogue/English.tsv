@@ -1,0 +1,120 @@
+id	event	speaker	requires_all	priority	english	cue	after_delivery	fallback
+D001	page.68.obj_townnpc_bunlady_73	Cinnamon’s caretaker	town.townnpc_bunlady=1	10	We made it past that footprint. Yesterday it was in front of us.	inherit	-	native
+D002	page.68.obj_townnpc_bunboy_72	Rabbit child	town.townnpc_bunboy=1	10	She says the little one needs a walk. I think the little one could use a ride.	inherit	-	native
+D003	page.68.obj_townnpc_bear1_73	Town bear	town.townnpc_bear1=1	10	Last meeting we voted on a chair. It won. Now we have somewhere to hold the meeting.	inherit	-	native
+D004	page.68.obj_townnpc_beartree_74	Gift bear	town.townnpc_beartree=1	10	I leave the bow loose. Your hands ought to be free when you open a present.	inherit	-	native
+D005	page.68.obj_townnpc_reddemon_73	Red resident	town.townnpc_reddemon=1	10	I took a day off from smiling once. Everybody brought me soup.	inherit	-	native
+D006	page.68.obj_townnpc_unfunny_73	Town mouse	town.townnpc_unfunny=1	10	I thought of a joke this morning. Then somebody asked how I was, and I told them.	inherit	-	native
+D007	page.68.obj_townnpc_monsterkid1_82	Monster Kid	town.townnpc_monsterkid1=1	10	Yo, same shirt again! Me too! We are REALLY good at this.	inherit	-	native
+D008	page.69.obj_townnpc_slimedad_70	Slime father	town.townnpc_slimedad=1	10	They let me pick the game once. Turns out sitting down isn't a game.	inherit	-	native
+D009	page.69.obj_townnpc_slimeson_75	Slime son	town.townnpc_slimeson=1	10	Wanna pick teams? You can have first pick. There are two of us.	inherit	-	native
+D010	page.69.obj_townnpc_slimedaughter_80	Slime daughter	town.townnpc_slimedaughter=1	10	I made up a new rule. Whoever says HUMAN first has to be it. ...Oh.	inherit	-	native
+D011	page.74.obj_librarynpc_lizard1_74	Librarian	town.librarynpc_lizard1=1	10	The sign has its own entry in the catalogue now. Under L.	inherit	-	native
+D012	page.74.obj_librarynpc_lizard2_71	Newspaper illustrator	town.librarynpc_lizard2=1	10	Stand still a second. Good. I needed somebody for the weather.	inherit	-	native
+D013	page.74.obj_librarynpc_wordsearch_74	Word-search author	town.librarynpc_wordsearch=1	10	I hid my name diagonally. My mother found it before she read the instructions.	inherit	-	native
+D014	page.74.obj_librarynpc_jumbler_74	Jumble author	town.librarynpc_jumbler=1	10	You have the face of someone who solved it on the way home. That counts.	inherit	-	native
+D015	page.73.obj_grillbynpc_hotandbothered_75	Restless patron	town.grillbynpc_hotandbothered=1	10	I got one person up! Oh. They were leaving.	inherit	-	native
+D016	page.73.obj_grillbynpc_hot2_77	Guard admirer	town.grillbynpc_hot2=1	10	First thing I would guard? My seat. I just got it warm.	inherit	-	native
+D017	page.73.obj_grillbynpc_grillby_74	Narrator	town.grillbynpc_grillby=1	10	(He turns a clean glass over. The little patch of counter under it is yours.)	inherit	-	native
+D018	page.73.obj_grillbynpc_foodmonster_77	Food enthusiast	town.grillbynpc_foodmonster=1	10	Do humans have a separate pocket for dessert? That would explain some things.	inherit	-	native
+D019	page.73.obj_townnpc_weirdfish_76	Fishing patron	town.townnpc_weirdfish=1	10	I tried asking about hobbies. The line got a bite right in the middle of mine.	inherit	-	native
+D020	page.73.obj_townnpc_hatescity_73	Capital-wary patron	town.townnpc_hatescity=1	10	I could stand a second bus stop. I draw the line at a second Snowdin.	inherit	-	native
+D021	page.73.obj_grillbynpc_mandog_76	Dogamy	town.grillbynpc_mandog=1	10	If he gets in your lap, let me know. My coat is under him.	inherit	-	native
+D022	page.73.obj_grillbynpc_womandog_78	Dogaressa	town.grillbynpc_womandog=1	10	(A day off means I get to sniff things for PERSONAL reasons.)	inherit	-	native
+D023	page.73.obj_grillbynpc_lesserdog_72	Narrator	town.grillbynpc_lesserdog=1	10	(It peeks at its own cards over its own shoulder.)	inherit	-	native
+D024	page.73.obj_grillbynpc_doggo_74	Doggo	town.grillbynpc_doggo=1	10	Keep talking while you come around the table. That stool has fooled me twice.	inherit	-	native
+D025	page.fight.obj_froggit_225	Narrator	fight.froggit=1	10	(It still has no idea what you said. It edges closer for the way you said it.)	inherit	-	native
+D026	page.fight.obj_whimsun_429	Narrator	fight.whimsun=1	10	(Whimsun watches your elbows. Your hands are already too close.)	inherit	-	native
+D027	page.fight.obj_moldsmal_434	Narrator	fight.moldsmal=1	10	(For one wobble you are exactly in time.)	inherit	-	native
+D028	page.fight.obj_migosp_246	Migosp	fight.migosp=1	10	Got room for one more foot? I brought six.	inherit	-	native
+D029	page.fight.obj_vegetoid_445	Narrator	fight.vegetoid=1	10	(Vegetoid counts you again. Apparently you count as seconds.)	inherit	-	native
+D030	page.fight.obj_loox_205	Loox	fight.loox=1	10	Look. We could just... look.	inherit	-	native
+D031	page.fight.obj_napstablook_603	Narrator	fight.napstablook=1	10	(Napstablook leaves a little more space between you.)	inherit	-	native
+D032	page.fight.obj_torielboss_843	Narrator	fight.torielboss=1	10	(She waits long enough for you to find the words.)	inherit	-	native
+D033	page.fight.obj_finalfroggit_489	Narrator	fight.finalfroggit=1	10	(This time it waits to hear how the sentence ends.)	inherit	-	native
+D034	page.fight.obj_astigmatism_518	Narrator	fight.astigmatism=1	10	(Its eye tracks your face for the smallest sign of a smirk.)	inherit	-	native
+D035	page.fight.obj_whimsalot_520	Narrator	fight.whimsalot=1	10	(For a breath, its wings beat a little more slowly.)	inherit	-	native
+D036	page.fight.obj_migospel_474	Narrator	fight.migospel=1	10	(Its painted smile stays exactly where it was.)	inherit	-	native
+D037	page.fight.obj_moldessa_470	Narrator	fight.moldessa=1	10	(One eye slides gently back to where it liked being.)	inherit	-	native
+D038	page.fight.obj_parsnik_495	Narrator	fight.parsnik=1	10	(The snakes have formed a very small lookout committee.)	inherit	-	native
+D039	page.fight.obj_movedoge_511	Narrator	fight.movedoge=1	10	(Doggo keeps his head trained on the last place you moved.)	inherit	-	native
+D040	page.fight.obj_lesserdoge_470	Narrator	fight.lesserdoge=1	10	(Its tail is keeping much better time than its feet.)	inherit	-	native
+D041	page.fight.obj_mandog_502	Narrator	fight.mandog=1	10	(Dogamy checks once more. His nose has given the same answer twice.)	inherit	-	native
+D042	page.fight.obj_womandog_508	Narrator	fight.womandog=1	10	(Dogaressa wrinkles her nose. She appears satisfied with its work.)	inherit	-	native
+D043	page.fight.obj_greatdog_512	Narrator	fight.greatdog=1	10	(The tail beats twice against the inside of the armor.)	inherit	-	native
+D044	page.fight.obj_snowdrake_560	Narrator	fight.snowdrake=1	10	(Snowdrake waits for the laugh to finish before starting another.)	inherit	-	native
+D045	page.fight.obj_chilldrake_540	Narrator	fight.chilldrake=1	10	(Chilldrake looks ready to disagree. This is terribly inconvenient.)	inherit	-	native
+D046	page.fight.obj_icecap_412	Narrator	fight.icecap=1	10	(The hat keeps entering your field of vision from the left.)	inherit	-	native
+D047	page.fight.obj_jerry_450	Narrator	fight.jerry=1	10	(Everyone suddenly remembers somewhere else to be.)	inherit	-	native
+D048	page.fight.obj_gyftrot_624	Narrator	fight.gyftrot=1	10	(There is already quite enough stuff attached to this conversation.)	inherit	-	native
+D049	page.fight.obj_glydeb_466	Narrator	fight.glydeb=1	10	(Glyde demonstrates the proper tempo with its fins.)	inherit	-	native
+D050	page.18.obj_cheesetable1_59	Narrator	frisk.cheese=1	10	(You try the other corner. It seems to be attached to the same table.)	inherit	-	native
+D051	page.21.obj_smallfrog_xadvice_63	Advice Froggit	frog.listen=1	10	Ribbit. (I practiced that speech on a wall. You did much better.)	inherit	-	native
+D052	page.22.obj_napstablook2_61	Napstablook	nap.hole=1	10	oh... you came down here again. was the upstairs full...?	inherit	-	native
+D053	page.29.obj_smallfrog_90	Cliff Froggit	frog.secret=1	10	Ribbit. (A secret sounds much bigger if you whisper it.)	inherit	-	native
+D054	page.35.obj_sockdrawer_67	Narrator	frisk.drawer=1	10	(You close it carefully. Some things are easier to put back than to explain.)	inherit	-	native
+D055	page.4.obj_torinteractable7_83	Toriel	tor.flowers=1	10	Here, on the edge. There is room to sit without crushing any.	inherit	-	native
+D056	page.47.obj_ladiesfishingrod_137	Narrator	frisk.rod=1	10	(The float settles. For a moment, you wait for handwriting.)	inherit	-	native
+D057	page.49.obj_dogringbell_149	Doggo	dog.bell=1	10	that you again? do me a favor. ring once for yes. ...wait.	inherit	-	native
+D058	page.66.obj_snowpoff_101	Narrator	frisk.poff=1	10	(You compare it with the last one. Neither seems flattered.)	inherit	-	native
+D059	page.76.obj_papcouch_70	Narrator	frisk.coins=1	10	(You check the cushions. They have recovered financially about as well as expected.)	inherit	-	native
+D060	page.76.obj_papsink_101	Papyrus	pap.sink=1	10	I DID CONSIDER A SHORTER FAUCET. BUT THEN THE SINK WOULD WIN.	inherit	-	native
+D061	page.77.obj_papcomputer_65	Papyrus	pap.computer=1	10	I HAVE ALSO BEEN FOLLOWING MYSELF. FOR QUALITY CONTROL.	inherit	-	native
+D062	page.77.obj_papbookshelf_63	Papyrus	pap.books=1	10	I KEEP THE GOOD ONES WITHIN REACH. THE OTHERS ARE ALSO THE GOOD ONES.	inherit	-	native
+D063	page.59.obj_papyrus_room_136	Papyrus	pap.hint=1	10	A SECOND HINT! TRY BEING THE SORT OF PERSON WHO SOLVED IT. HOW IS IT GOING?	inherit	-	native
+D064	page.61.obj_dogroom_npc_75	Sculpture observer	local.sculpture=1	10	Give the artist a minute. The snow is doing its best to hold still.	inherit	-	native
+D065	page.53.obj_nicecreamguy_123	Nice Cream Guy	vendor.pitch=1	10	I wrote something nice on this one, too. Hardest part is getting the wrapper back on.	inherit	-	native
+D066	page.50.obj_sans_room_123	Sans	sans.blue=1	10	got it? good. i was running out of colors with traffic laws.	inherit	-	native
+D067	page.4.obj_torinteractable7_83	Toriel	tor.flowers=1&tor.voice=1&door.joke_offer=0	30	My friend behind the door is one joke short. If he asks what pie does in the snow, tell him it makes a crust.	warm	door.joke_offer=1&frisk.joke=1	native
+D068	node.sans.joke	Sans	frisk.joke=1&sans.voice=1&sans.joke=0	10	a pie making a crust. she let you take that one outside? must have cooled down.	still	sans.joke=1	native
+D069	node.sans.joke	Sans	sans.joke=1&sans.answer=0	20	here. in case you ever get one back to her. what pays the rent in a bakery? the dough.	still	sans.answer=1	native
+D070	node.flower.visit	Flowey	flowey.pap=1&pap.flower=1&flowey.tip=0	10	Let them ask for the hint, Papyrus. People LOVE thinking they solved something.	private	flowey.tip=1&pap.tip=1	native
+D071	page.59.obj_papyrus_room_134	Papyrus	pap.tip=1	30	I HAVE A HINT READY. I AM ALLOWING YOU THE HONOR OF REQUESTING IT!	proud	-	native
+D072	page.fight.obj_papyrusboss_1663	Papyrus	pap.heard=1&pap.warned=0	30	WAIT. I GAVE THE FIRST ONE THE BENEFIT OF THE DOUBT. PLEASE GIVE THE NEXT ONE A REST.	firm	pap.warned=1	native
+D073	page.fight.obj_papyrusboss_1664	Papyrus	pap.warned=1&pap.pressed=0	30	I SEE. I DID HEAR YOU THE FIRST TIME.	firm	pap.pressed=1	native
+D074	node.pap.door	Papyrus	pap.pressed=1&pap.refused=0	10	I HAVE DECIDED TO KEEP THE HOUSE TO MYSELF TODAY. YOU CAN STILL SAY HELLO FROM THERE.	door	pap.refused=1	native
+D075	node.pap.door	Papyrus	pap.refused=1&pap.apology=0	30	HELLO FROM HERE! YES, THIS IS STILL HERE.	door	-	native
+D076	node.pap.door	Papyrus	pap.refused=1&pap.apology=1	40	I AM GLAD WE TALKED. I WOULD LIKE TO LEAVE IT THERE TODAY.	door	-	native
+D077	node.pap.apology	Papyrus	pap.refused=1&pap.apology=0	10	THANK YOU FOR SAYING WHICH PART. I WAS WORRIED WE WERE ABOUT TO DISCUSS THE DOORMAT.	door	pap.apology=1	native
+D078	node.brothers.report	Papyrus	pap.refused=1&pap.brother=1&sans.brother=1&sans.knows_refusal=0	10	SANS! IF YOU SET OUT AN EXTRA PLATE, PUT IT BACK. I CALLED OFF MY VISIT.	private	sans.knows_refusal=1	native
+D079	node.flower.report	Papyrus	pap.refused=1&pap.flower=1&flowey.pap=1&flowey.knows_refusal=0	10	I TURNED DOWN A GUEST, FLOWER. YES. I KNEW I WAS ALLOWED. IT STILL FELT STRANGE.	private	flowey.knows_refusal=1	native
+D080	node.kids.turn	Slime daughter	slime.turn=0	10	Me? I get to pick? Okay. You have to guess what I am. I am NOT a human.	warm	slime.turn=1	native
+D081	node.kid.witness	Monster Kid	slime.turn=1&kid.witness=0	10	Yo, you just LET her choose? Hang on. I wanna see what she picks.	turn	kid.witness=1	native
+D082	page.68.obj_townnpc_monsterkid1_82	Monster Kid	kid.witness=1	30	Yo! Next time we play, I call being the bridge. A bridge gets to be in BOTH teams.	warm	-	native
+D083	node.vendor.return	Nice Cream Guy	vendor.paid=1&vendor.help=0	10	Hey, my wrapper! I wrote the joke on the wrong side. Thanks for keeping it out of the snow.	inherit	vendor.help=1	native
+D084	node.vendor.offer	Nice Cream Guy	vendor.help=1&vendor.offered=0	10	Sit by the stand a second. I saved a Nice Cream for you. It even has a nice corner left.	warm	vendor.offered=1	native
+D085	node.vendor.full	Nice Cream Guy	vendor.offered=1&vendor.claimed=0	10	No room? I can keep it cold. This is the one part of business I have figured out.	inherit	-	native
+D086	node.vendor.take	Nice Cream Guy	vendor.offered=1&vendor.claimed=0	10	There you go. This one says you did a nice thing. I checked which side.	warm	-	native
+D087	node.snowman.return	Snowman	snowman.received=1&frisk.piece=1	10	Oh, hello again. Is that the side that faced the road? I always wondered what it saw.	inherit	-	native
+D088	node.spider.post	Narrator	spider.buyer=1&spider.dispatch=0	10	(A spider folds a receipt eight times. Another slips it under one arm and sets off.)	turn	spider.dispatch=1	native
+D089	page.43.obj_floweytrigger2_197	Flowey	flowey.prior=1	30	You let her go once. Were you waiting to see if she would do the same for you?	still	-	native
+D090	page.307.SCR_TEXT_3528	Flowey	flowey.firstmiss=1	30	Gosh, you sure move fast when you know where they are going. Want me to stand still for YOUR turn?	firm	-	native
+D091	page.31.obj_torieltrigger5_194	Toriel	tor.dummy=1	30	You introduced yourself so nicely to the dummy. Would you care to meet someone who can offer you a chair?	warm	-	native
+D092	page.38.obj_torieltrigger9_82	Toriel	tor.danger=1	30	I have asked you to go upstairs. I know you heard me. I would like to know why you came back.	firm	-	native
+D093	page.60.obj_papyrus4_212	Papyrus	pap.seenpaper=1&pap.brother=1	10	SANS USED ONE SHEET OF PAPER. I HAVE USED AN ENTIRE MACHINE. THIS SHOULD GIVE YOU SOME IDEA OF THE PUZZLE.	proud	-	native
+D094	page.22.obj_napstablook2_61	Napstablook	nap.patient=1	30	oh... the patient one. good. this might take a while...	still	-	native
+D095	page.76.obj_papsink_101	Papyrus	pap.heardmeal=1	25	YOU HAVE ALREADY SAMPLED THE FOOD. NOW BEHOLD THE THING I WASHED THE DISH IN!	proud	-	native
+D096	node.kid.invite	Monster Kid	town.townnpc_monsterkid1=1&kid.invited=0	10	Across town? Yo, give me a head start. It takes me a minute to do corners.	turn	kid.invited=1	native
+D097	node.sans.plate	Sans	sans.knows_refusal=1&sans.place=0	10	yeah, he told me. i put the plate away. you can leave the rest with him.	door	sans.place=1	native
+D098	node.flower.advice	Flowey	flowey.knows_refusal=1&flowey.advice=0	10	Did they ask when you might change your mind? I would let them keep asking.	private	flowey.advice=1	native
+D099	node.pap.ownanswer	Papyrus	flowey.advice=1&pap.ownanswer=0	10	I ALREADY GAVE THEM MY ANSWER. MAKING THEM GUESS WOULD BE A VERY BAD PUZZLE.	private	pap.ownanswer=1	native
+D100	node.pap.press	Papyrus	pap.warned=1&pap.pressed=0	10	OH. YOU SAVED IT UNTIL I GOT HOME. I THINK I UNDERSTAND NOW.	firm	pap.pressed=1&pap.doorheard=1	native
+D101	page.73.obj_grillbynpc_womandog_97	Dogaressa	dog.wait=1	25	(I left his stool where it was. He knows where it is if nobody moves it.)	still	-	native
+D102	page.73.obj_grillbynpc_mandog_96	Dogamy	dog.large_due=1	25	I could get a game going with three. Who would tell him we started without him?	still	-	native
+D103	node.dad.witness	Slime father	slime.turn=1&dad.seen_turn=0	10	See the little one keeping score? She made up the game and I am already losing.	warm	dad.seen_turn=1	native
+D104	page.69.obj_townnpc_slimedad_70	Slime father	dad.seen_turn=1	30	Think I might ask to be the mountain. Very little running involved.	warm	-	native
+D105	page.38.obj_torieltrigger8_78	Toriel	tor.hurt=1	25	When you came up those steps, you were hurt. You did not have to tell me who did it. You can tell me what you need.	warm	-	native
+D106	node.sans.stare	Sans	sans.stare=0	10	usually when somebody looks at me that long, i check if my head is on straight.	still	sans.stare=1	native
+D107	node.sans.stare	Sans	sans.stare=1	20	okay. still on straight.	still	-	native
+D108	page.44.scr_papcall_25	Papyrus	pap.called=1	25	YES! I AM STILL ON THE PHONE. I ADMIT MY PATROL RADIUS HAS IMPROVED.	proud	-	native
+D109	page.fight.obj_womandog_277	Narrator	dog.saw_husband_die=1	35	(She moves to cover the space where her husband stood.)	still	-	native
+D110	page.fight.obj_mandog_280	Narrator	dog.saw_wife_die=1	35	(He steps toward her before he remembers there is still a fight.)	still	-	native
+D111	node.group.react_ordinary	Narrator	fight.saw_ordinary=1	10	(For a moment, your opponent keeps watching the empty spot.)	still	-	native
+D112	node.group.react_jerry	Narrator	fight.saw_jerry=1	10	(Someone looks at the gap in the group. Nobody steps into it.)	still	-	native
+D113	page.17.SCR_TEXT_1576	Talkative rock	rock.request=1	10	Next time point with your shoe, pumpkin. I have a very good view of shoes.	inherit	-	native
+D114	page.13.SCR_TEXT_1639	Narrator	frisk.candy=1	10	(You remember how loud the wrapper was the first time.)	inherit	-	native
+D115	page.68.obj_papmailbox_79	Papyrus	pap.mail=1	25	IF SOMETHING DOES ARRIVE, I WOULD LIKE TO BE THE FIRST TO BE SURPRISED.	firm	-	native
+D116	page.71.obj_townnpc_innlady_199	Innkeeper	inn.rest=1	25	Back so soon? At this rate I can make your bed without taking the corners off.	warm	-	native
+D117	page.75.obj_chewtoy_98	Narrator	frisk.shed=1	10	(Between this and the bed, you can make a fairly good guess about the guest list.)	inherit	-	native
+D118	page.77.obj_bonebox_66	Papyrus	pap.bones=1	10	I KEEP THEM IN ORDER OF DIFFICULTY. FOR ME. THEY ARE VERY DIFFICULT TO PACK.	proud	-	native
+D119	page.15.obj_torielcall4_91	Toriel	tor.flavor=1	25	I did write your answer down. This is a different question. There is room on the paper.	warm	-	native

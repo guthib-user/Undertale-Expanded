@@ -1,0 +1,127 @@
+key	owner	lifetime	initial	cap	meaning	writes_after_delivery	dialogue_readers
+town.townnpc_bunlady	Cinnamon’s caretaker	run	0	1	Personally described taking Cinnamon out.	page.68.obj_townnpc_bunlady_71	D001
+town.townnpc_bunboy	Rabbit child	run	0	1	Previously expressed unease to this visitor.	page.68.obj_townnpc_bunboy_71	D002
+town.townnpc_bear1	Town bear	run	0	1	Explained how the town handles problems.	page.68.obj_townnpc_bear1_72	D003
+town.townnpc_beartree	Gift bear	run	0	1	Told the human where the gift tradition came from.	page.68.obj_townnpc_beartree_72	D004
+town.townnpc_reddemon	Red resident	run	0	1	Has discussed smiling through trouble.	page.68.obj_townnpc_reddemon_72	D005
+town.townnpc_unfunny	Town mouse	run	0	1	Has discussed the pressure to joke.	page.68.obj_townnpc_unfunny_72	D006
+town.townnpc_monsterkid1	Monster Kid	run	0	1	Personally greeted the human over the stripes.	page.68.obj_townnpc_monsterkid1_81	D007;D096
+town.townnpc_slimedad	Slime father	run	0	1	Met the human beside his children.	page.69.obj_townnpc_slimedad_70	D008
+town.townnpc_slimeson	Slime son	run	0	1	Proposed a game to the human.	page.69.obj_townnpc_slimeson_75	D009
+town.townnpc_slimedaughter	Slime daughter	run	0	1	Previously objected to being assigned the human.	page.69.obj_townnpc_slimedaughter_80	D010
+town.librarynpc_lizard1	Librarian	run	0	1	Addressed the spelling of the sign.	page.74.obj_librarynpc_lizard1_70	D011
+town.librarynpc_lizard2	Newspaper illustrator	run	0	1	Talked about producing the local paper.	page.74.obj_librarynpc_lizard2_71	D012
+town.librarynpc_wordsearch	Word-search author	run	0	1	Identified their work to Frisk.	page.74.obj_librarynpc_wordsearch_74	D013
+town.librarynpc_jumbler	Jumble author	run	0	1	Has personally commented on the visitor’s puzzle expression.	page.74.obj_librarynpc_jumbler_74	D014
+town.grillbynpc_hotandbothered	Restless patron	run	0	1	Previously tried to get the room moving.	page.73.obj_grillbynpc_hotandbothered_75	D015
+town.grillbynpc_hot2	Guard admirer	run	0	1	Described the appeal of the Royal Guard.	page.73.obj_grillbynpc_hot2_75	D016
+town.grillbynpc_grillby	Grillby	run	0	1	Was present for the counter exchange about offering a drink.	page.73.obj_grillbynpc_grillby_74	D017
+town.grillbynpc_foodmonster	Food enthusiast	run	0	1	Asked about human digestion.	page.73.obj_grillbynpc_foodmonster_77	D018
+town.townnpc_weirdfish	Fishing patron	run	0	1	Confided the plan for finding a date.	page.73.obj_townnpc_weirdfish_75	D019
+town.townnpc_hatescity	Capital-wary patron	run	0	1	Discussed change in Snowdin.	page.73.obj_townnpc_hatescity_72	D020
+town.grillbynpc_mandog	Dogamy	run	0	1	Gave Frisk a warning about sitting near the large dog.	page.73.obj_grillbynpc_mandog_76	D021
+town.grillbynpc_womandog	Dogaressa	run	0	1	Discussed sentry work with this visitor.	page.73.obj_grillbynpc_womandog_78	D022
+town.grillbynpc_lesserdog	Lesser Dog	run	0	1	Observed a hand of solitary poker with the human nearby.	page.73.obj_grillbynpc_lesserdog_72	D023
+town.grillbynpc_doggo	Doggo	run	0	1	Has talked to this visitor at the bar.	page.73.obj_grillbynpc_doggo_74	D024
+fight.froggit	Froggit	target	0	1	Heard the gentle ACT directed at this Froggit.	page.fight.obj_froggit_225	D025
+fight.whimsun	Frisk	target	0	1	Frisk inspected this particular target earlier in the current battle.	page.fight.obj_whimsun_410	D026
+fight.moldsmal	Moldsmal	target	0	1	Mirrored the human’s movement.	page.fight.obj_moldsmal_434	D027
+fight.migosp	Migosp	target	0	1	Addressed Frisk while free of the group.	page.fight.obj_migosp_246	D028
+fight.vegetoid	Frisk	target	0	1	Frisk inspected this particular target earlier in the current battle.	page.fight.obj_vegetoid_414	D029
+fight.loox	Loox	target	0	1	Acknowledged that the human let the matter drop.	page.fight.obj_loox_205	D030
+fight.napstablook	Napstablook	target	0	1	Saw a deliberately cruel look directed at them.	page.fight.obj_napstablook_603	D031
+fight.torielboss	Toriel	target	0	1	Saw an attempt to begin a conversation during the confrontation.	page.fight.obj_torielboss_843	D032
+fight.finalfroggit	Final Froggit	target	0	1	Understood the compliment.	page.fight.obj_finalfroggit_489	D033
+fight.astigmatism	Astigmatism	target	0	1	Witnessed the human refrain from picking on it.	page.fight.obj_astigmatism_518	D034
+fight.whimsalot	Whimsalot	target	0	1	Saw Frisk kneel in prayer.	page.fight.obj_whimsalot_520	D035
+fight.migospel	Migospel	target	0	1	Received a failed attempt at conversation.	page.fight.obj_migospel_474	D036
+fight.moldessa	Moldessa	target	0	1	Let Frisk adjust its face under this ACT result.	page.fight.obj_moldessa_470	D037
+fight.parsnik	Frisk	target	0	1	Frisk inspected this particular target earlier in the current battle.	page.fight.obj_parsnik_478	D038
+fight.movedoge	Doggo	target	0	1	Detected motion during an unsuccessful approach.	page.fight.obj_movedoge_511	D039
+fight.lesserdoge	Frisk	target	0	1	Frisk inspected this particular target earlier in the current battle.	page.fight.obj_lesserdoge_449	D040
+fight.mandog	Dogamy	target	0	1	Recognizes the already-familiar scent on this target.	page.fight.obj_mandog_502	D041
+fight.womandog	Dogaressa	target	0	1	Recognizes the already-familiar scent on this target.	page.fight.obj_womandog_508	D042
+fight.greatdog	Frisk	target	0	1	Frisk inspected this particular target earlier in the current battle.	page.fight.obj_greatdog_466	D043
+fight.snowdrake	Snowdrake	target	0	1	Heard Frisk laugh after the punch line.	page.fight.obj_snowdrake_560	D044
+fight.chilldrake	Chilldrake	target	0	1	Heard an answer after actually stating a position.	page.fight.obj_chilldrake_540	D045
+fight.icecap	Ice Cap	target	0	1	Saw the human deliberately look away.	page.fight.obj_icecap_412	D046
+fight.jerry	Frisk	target	0	1	Frisk inspected this particular target earlier in the current battle.	page.fight.obj_jerry_442	D047
+fight.gyftrot	Gyftrot	target	0	1	Refused the offered gift at this point.	page.fight.obj_gyftrot_624	D048
+fight.glydeb	Frisk	target	0	1	Frisk inspected this particular target earlier in the current battle.	page.fight.obj_glydeb_455	D049
+frisk.cheese	Frisk	run	0	1	Personally inspected the stuck cheese.	page.18.obj_cheesetable1_59	D050
+frog.listen	Advice Froggit	run	0	1	This listener heard the frog’s advice to completion.	page.21.obj_smallfrog_xadvice_63	D051
+nap.hole	Napstablook	run	0	1	Personally shared their predicament in the pit.	page.22.obj_napstablook2_61	D052
+frog.secret	Cliff Froggit	run	0	1	Started a private aside with this human.	page.29.obj_smallfrog_90	D053
+frisk.drawer	Frisk	run	0	1	Looked inside Toriel’s drawer.	page.35.obj_sockdrawer_67	D054
+tor.flowers	Toriel	run	0	1	Spoke to the returned human at the flowerbed.	page.4.obj_torinteractable7_83	D055;D067
+frisk.rod	Frisk	run	0	1	Sent the fishing line back out.	page.47.obj_ladiesfishingrod_137	D056
+dog.bell	Doggo	run	0	1	Heard the first bell call without identifying the ringer.	page.49.obj_dogringbell_148	D057
+frisk.poff	Frisk	run	0	1	Inspected the first distinct snow-poff response.	page.66.obj_snowpoff_100	D058
+frisk.coins	Frisk	run	0	1	Previously saw the completed couch reward.	page.76.obj_papcouch_64	D059
+pap.sink	Papyrus	run	0	1	Explained the height of his sink.	page.76.obj_papsink_101	D060
+pap.computer	Papyrus	run	0	1	Confided his follower count.	page.77.obj_papcomputer_65	D061
+pap.books	Papyrus	run	0	1	Explained a favorite book.	page.77.obj_papbookshelf_63	D062
+pap.hint	Papyrus	run	0	1	Offered puzzle help to this human.	page.59.obj_papyrus_room_134	D063
+local.sculpture	Sculpture observer	run	0	1	Discussed the dog sculptor’s difficulty.	page.61.obj_dogroom_npc_75	D064
+vendor.pitch	Nice Cream Guy	run	0	1	Made the forest sales pitch to Frisk.	page.53.obj_nicecreamguy_123	D065
+sans.blue	Sans	run	0	1	Personally gave the human the blue-attack advice.	page.50.obj_sans_room_123	D066
+door.joke_offer	Toriel	run	0	1	Toriel proposed a two-part joke to carry to her regular at the door.	D067	D067
+frisk.joke	Frisk	run	0	1	Heard both parts firsthand at the flowerbed.	D067	D068
+sans.joke	Sans	run	0	1	Heard Frisk deliver the agreed setup at the Snowdin station.	D068	D068;D069
+sans.answer	Sans	run	0	1	Supplied the requested reply to the traveling human.	D069	D069
+flowey.tip	Flowey	run	0	1	Personally delivered the quiet-puzzle suggestion to Papyrus.	D070	D070
+pap.tip	Papyrus	run	0	1	Heard the flower’s suggestion in a private meeting.	D070	D071
+pap.heard	Papyrus	run	0	1	Heard and privately registered the first accepted jab.	page.fight.obj_papyrusboss_1661	D072
+pap.warned	Papyrus	run	0	1	An explicit boundary was actually delivered to Frisk.	D072	D072;D073;D100
+pap.pressed	Papyrus	run	0	1	Frisk intentionally renewed the accepted jab after the warning.	D073;D100	D073;D074;D100
+pap.refused	Papyrus	run	0	1	The hosted visit was actually refused at the doorstep.	D074	D074;D075;D076;D077;D078;D079
+pap.apology	Papyrus	run	0	1	Heard Frisk acknowledge the refused visit.	D077	D075;D076;D077
+sans.knows_refusal	Sans	run	0	1	Papyrus chose to tell his brother he refused a visit.	D078	D078;D097
+flowey.knows_refusal	Flowey	run	0	1	Papyrus privately disclosed the refusal to Flowey.	D079	D079;D098
+kid.witness	Monster Kid	run	0	1	Saw Frisk step back to give the other child room.	D081	D081;D082
+slime.turn	Slime daughter	run	0	1	Personally saw the human hand over a turn.	D080	D080;D081;D103
+frisk.piece	Frisk	run	0	1	Accepted the Snowman’s first piece with a successful grant.	node.snowman.give	D087
+snowman.received	Snowman	run	0	1	Saw first piece actually entrusted to this human.	node.snowman.give	D087
+vendor.help	Nice Cream Guy	run	0	1	Observed Frisk return the wrapper to his counter.	D083	D083;D084
+vendor.offered	Nice Cream Guy	run	0	1	Reserved his one courtesy item after seeing strain.	D084	D084;D085;D086
+vendor.claimed	Nice Cream Guy	run	0	1	A verified inventory insertion spent his reserved item.	node.vendor.stock	D085;D086
+spider.buyer	Bake sale spiders	run	0	1	The Ruins sale completed with item delivered and gold spent.	node.spider.sale;node.spider.sale.big	D088
+spider.dispatch	Bake sale spiders	run	0	1	The local group entrusted a receipt to a departing courier.	D088	D088
+tor.voice	Toriel	baseline	1	1	Recognizes the recurring voice outside the Ruins door.	-	D067
+sans.voice	Sans	baseline	1	1	Recognizes the voice beyond the door and remembers the promise.	-	D068
+pap.brother	Papyrus	baseline	1	1	Knows Sans and their shared home.	-	D078;D093
+sans.brother	Sans	baseline	1	1	Knows Papyrus, their home and his routines.	-	D078
+pap.flower	Papyrus	baseline	1	1	Knows the helpful flower he calls his friend.	-	D070;D079
+flowey.pap	Flowey	baseline	1	1	Knows Papyrus and how he responds to encouragement.	-	D070;D079
+flowey.prior	Flowey	exception	0	1	Observed earlier eligible timeline through native Flowey-specific history. An unobserved mod branch never enters this field.	node.flowey.history	D089
+vendor.paid	Nice Cream Guy	run	0	1	A local ordinary sale of item 17 debited 15G and actually inserted the item.	node.vendor.paid	D083
+flowey.firstmiss	Flowey	target	0	1	Watched the first opening pellet wave miss and addressed this human about it.	page.307.SCR_TEXT_3524	D090
+tor.dummy	Toriel	run	0	1	Personally witnessed the scripted practice dummy conversation.	page.fight.obj_dummymonster_447	D091
+tor.danger	Toriel	run	0	1	Delivered an actual warning at the basement stairs.	page.38.obj_torieltrigger8_78	D092
+pap.seenpaper	Papyrus	run	0	1	Personally saw Frisk stop for the paper puzzle.	page.55.obj_papyrus3_245	D093
+nap.patient	Napstablook	run	0	1	Experienced the patient smile during the Ruins battle.	page.fight.obj_napstablook_622	D094
+pap.heardmeal	Papyrus	run	0	1	Heard Frisk claim to have eaten the spaghetti. This field records the statement alone.	page.58.SCR_TEXT_894	D095
+snow.laughed	Snowdrake	run	0	1	Personally heard the human laugh after his own joke in the encounter.	page.fight.obj_snowdrake_560	-
+kid.invited	Monster Kid	run	0	1	Accepted the human’s invitation to a game across town.	D096	D096
+sans.place	Sans	run	0	1	Responded when asked about the unused plate after hearing Papyrus explain it.	D097	D097
+flowey.advice	Flowey	run	0	1	Gave Papyrus advice about the cancelled visit during their own second contact.	D098	D098;D099
+pap.ownanswer	Papyrus	run	0	1	Personally declined his flower friend’s advice about making the human wait.	D099	D099
+pap.doorheard	Papyrus	run	0	1	Heard the human repeat the jab at the invitation after a delivered battle warning.	D100	-
+dog.wait	Dogaressa	run	0	1	Personally waited at the meeting place for Doggo and mentioned his absence.	page.73.obj_grillbynpc_womandog_97	D101
+dog.large_due	Dogamy	run	0	1	Expected the large dog at the bar and remarked that he had yet to arrive.	page.73.obj_grillbynpc_mandog_96	D102
+dad.seen_turn	Slime father	run	0	1	Actually observed his daughter given the lead in their local game.	D103	D103;D104
+tor.hurt	Toriel	run	0	1	Saw and addressed an injury before healing Frisk outside Home.	page.31.obj_torieltrigger5_187;page.31.obj_torieltrigger5_189	D105
+sans.stare	Sans	run	0	1	Personally watched Frisk hold an unsettling stare at his forest station.	D106	D106;D107
+pap.called	Papyrus	run	0	1	A connected early phone call reached the end of his first station explanation.	page.44.scr_papcall_20	D108
+dog.saw_husband_die	Dogaressa	run	0	1	Personally witnessed the human kill the other spouse during their paired sentry encounter.	node.dogs.wife	D109
+dog.saw_wife_die	Dogamy	run	0	1	Personally witnessed the human kill the other spouse during their paired sentry encounter.	node.dogs.husband	D110
+fight.saw_ordinary	Living encounter partner	target	0	1	Directly saw the human land the lethal hit on the ordinary victim in this encounter.	node.group.ordinary	D111
+fight.saw_jerry	Living encounter partner	target	0	1	Directly saw the human land the lethal hit on the jerry victim in this encounter.	node.group.jerry	D112
+world.crossed	World	run	0	1	Completed the eastward transition from room 81 into room 82 on this campaign timeline.	node.world.crossed	-
+rock.request	Talkative rock	run	0	1	Heard the human’s first request to move.	page.17.SCR_TEXT_1564	D113
+frisk.candy	Frisk	run	0	1	Personally took and received the first ordinary candy.	page.13.SCR_TEXT_1624	D114
+pap.mail	Papyrus	run	0	1	Personally noticed the human checking his mailbox and objected.	page.68.obj_papmailbox_75	D115
+inn.rest	Innkeeper	run	0	1	Personally greeted this guest when they returned from their brief rest.	page.71.obj_townnpc_innlady_200	D116
+frisk.shed	Frisk	run	0	1	Personally inspected the small bed during a shed visit.	page.75.obj_doggiebed_98	D117
+pap.bones	Papyrus	run	0	1	Identified a box of attacks he actually used in his battle.	page.77.obj_bonebox_64	D118
+tor.flavor	Toriel	run	0	1	Spoke to this human about their preference during her second ingredient call.	page.15.obj_torielcall3_96	D119

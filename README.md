@@ -1,5 +1,7 @@
 # Undertale Reactive World
 
+The [opening through Snowdin handoff](TIGs/Campaign/Opening-through-Snowdin/README.md) contains the room-by-room instructions, relationship boundaries, original dialogue, live flag sheet and native verification commands for Sol.
+
 This project explores how witnessed actions, private memories, and reports can change the playable story in Undertale. The first scenario follows Papyrus's decision about inviting the human home and what Undyne can learn afterward.
 
 ## Project references

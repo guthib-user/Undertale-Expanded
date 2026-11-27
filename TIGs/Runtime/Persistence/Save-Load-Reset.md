@@ -1,5 +1,7 @@
 # Saving a social timeline beside a native save
 
+For the Linux opening-through-Snowdin patch, follow the [slot trailer binding](../../Campaign/Opening-through-Snowdin/Execution/Native-Adapter.md). It identifies the save, load and temporary slot entry points. The general companion-file protocol below applies to targets that need separate storage.
+
 **Implementation specification.** The existing native floor sample holds one decision on its live scene instance. The social lab rebuilds state by replaying events. Durable per-save social state belongs in a later slice. This guide defines how to add it without allowing lost writes or importing another run’s memories.
 
 ## Inspect the supported build

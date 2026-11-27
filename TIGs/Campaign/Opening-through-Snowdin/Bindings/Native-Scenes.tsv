@@ -1,0 +1,187 @@
+msc	SCR_TEXT_case_line	placed_caller_or_choice	has_localized_choice	tested_choice_indices	possible_native_writes	inventory_and_cost_calls
+3	15	gml_Object_obj_battlecontroller_Step_0	0	-	-	-
+7	86	gml_Object_obj_battlecontroller_Step_0	0	-	-	-
+9	112	gml_Object_obj_battlecontroller_Step_0	0	-	-	-
+15	206	gml_Object_obj_savepoint_Alarm_0	0	-	global.flag[91] = 1	-
+30	401	gml_Object_obj_sansbox_Alarm_0	1	-	-	-
+31	406	choice from 30	0	0;1	-	-
+200	439	gml_Object_obj_floweytrigger_Collision_1576	0	-	-	-
+201	448	gml_Object_obj_floweytrigger_Alarm_2	0	-	-	-
+202	452	gml_Object_obj_torieltrigger1_Alarm_2;gml_Object_obj_torieltrigger1_Collision_1576;gml_Object_obj_torieltrigger5_Alarm_2	0	-	-	-
+203	456	gml_Object_obj_torieltrigger1_Alarm_5;gml_Object_obj_torieltrigger2_Alarm_5	0	-	-	-
+204	462	gml_Object_obj_torieltrigger2_Step_0	0	-	-	-
+205	473	gml_Object_obj_torinteractable1_Alarm_0	0	-	-	-
+206	476	gml_Object_obj_torinteractable1_Alarm_0	0	-	-	-
+207	480	gml_Object_obj_torinteractable2_Alarm_0	0	-	-	-
+208	487	gml_Object_obj_torinteractable2_Alarm_0	0	-	-	-
+210	499	gml_Object_obj_torieltrigger2_Step_0	0	-	-	-
+211	503	gml_Object_obj_torieltrigger3_Step_0	0	-	-	-
+212	512	gml_Object_obj_torieltrigger3_Alarm_7	0	-	-	-
+214	543	gml_Object_obj_torinteractable4_Alarm_0	0	-	-	-
+215	554	gml_Object_obj_torinteractable4_Alarm_0	0	-	-	-
+216	558	gml_Object_obj_toroverworld5_Other_4	0	-	-	-
+219	569	gml_Object_obj_torinteractable6_Alarm_0	0	-	-	-
+220	572	gml_Object_obj_torieltrigger4_Step_0	0	-	-	-
+221	584	gml_Object_obj_toroverworld7_Create_0	0	-	-	-
+224	621	gml_Object_obj_ladiesfishingrod_Alarm_0	1	-	-	-
+225	626	choice from 224	0	0;1	-	-
+226	648	gml_Object_obj_nicesnowman_Alarm_0	1	-	global.flag[56] = 5;global.flag[56] = 2	scr_itemcheck(16;scr_storagecheck(16;scr_itemget(16
+227	708	choice from 226	0	0;1	global.flag[56] = 1	scr_itemget(16
+228	728	gml_Object_obj_papyrus3_Step_0;gml_Object_obj_papyrus4_Step_0	1	-	-	-
+229	752	choice from 228	0	0;1	global.flag[58] = 0;global.flag[58] = 1	-
+230	774	gml_Object_obj_nicecreamguy_Alarm_0;gml_Object_obj_nicecreamguy_Step_1	1	-	-	-
+231	792	choice from 230	0	0;1	global.gold -= 15;global.flag[60] += 15	scr_cost, 15;scr_itemget, 17
+232	829	gml_Object_obj_nicecreamguy_Alarm_0;gml_Object_obj_nicecreamguy_Step_1	1	-	-	scr_itemcheck(26
+233	875	choice from 232	0	0;1	global.gold -= 25;global.flag[60] += 25;global.gold -= 15;global.flag[60] += 15;global.flag[80] += 1	scr_itemcheck(26;scr_cost, 25;scr_cost, 15;scr_itemget, 17;scr_itemget(17
+235	956	gml_Object_obj_sans_room_Alarm_0	1	-	-	-
+236	961	choice from 235	1	0;1	-	-
+237	973	choice from 236	1	0;1	-	-
+238	985	choice from 237	1	0;1	-	-
+239	996	choice from 238	0	0;1	-	-
+240	1015	gml_Object_obj_papyrus6_Step_0	1	-	-	-
+241	1023	choice from 240	0	0;1	global.flag[62] = 1;global.flag[62] = 2	-
+243	1044	gml_Object_obj_papyrus4_Step_0	1	-	-	-
+244	1082	choice from 243	1	0;1	-	-
+245	1122	choice from 244	0	0;1	-	-
+246	1152	gml_Object_obj_npc_room_Alarm_0	1	-	-	-
+247	1164	choice from 246	0	0;1	global.flag[104] = 1	scr_itemget, 23
+248	1189	gml_Object_obj_npc_room_Alarm_0	1	-	-	-
+249	1201	choice from 248	0	0;1	global.flag[105] = 1	scr_itemget, 24
+250	1225	gml_Object_obj_npc_room_Alarm_0	1	-	-	-
+251	1254	choice from 250	0	0;1	global.flag[80] -= 1	scr_itemget, 26
+252	1294	gml_Object_obj_npc_room_Alarm_0	1	-	-	-
+253	1306	choice from 252	0	0;1	global.flag[106] = 1	scr_itemget, 25
+260	1437	gml_Object_obj_npc_room_Alarm_0	1	-	-	-
+261	1449	choice from 260	0	0;1	global.flag[110] = 1	scr_itemget, 47
+262	1473	gml_Object_obj_npc_room_Alarm_0	1	-	-	-
+263	1485	choice from 262	0	0;1	global.flag[111] = 1	scr_itemget, 46
+264	1509	gml_Object_obj_npc_room_Alarm_0	1	-	-	-
+265	1521	choice from 264	0	0;1	global.flag[112] = 1	scr_itemget, 40
+266	1545	gml_Object_obj_npc_room_Alarm_0	1	-	-	-
+267	1557	choice from 266	0	0;1	global.flag[113] = 1;global.gold += 100	-
+268	1573	gml_Object_obj_npc_room_Alarm_0	1	-	-	-
+269	1592	choice from 268	0	0;1	global.flag[114] = 1	scr_itemget(52;scr_itemget, 51
+270	1627	gml_Object_obj_npc_room_Alarm_0	1	-	-	-
+271	1639	choice from 270	0	0;1	global.flag[115] = 1	scr_itemget, 50;scr_itemget, 53
+272	1674	gml_Object_obj_npc_room_Alarm_0	0	-	-	-
+273	1677	gml_Object_obj_nicecreamguy_Alarm_0;gml_Object_obj_nicecreamguy_Step_1	1	-	-	-
+274	1695	choice from 273	0	0;1	global.gold -= 12;global.flag[60] += 12	scr_cost, 12;scr_itemget, 17
+500	1731	gml_Object_obj_readable_flowers1_Alarm_0	0	-	-	-
+501	1735	gml_Object_obj_readable_sign1_Alarm_0	0	-	-	-
+503	1741	gml_Object_obj_readable_plaque_1_Alarm_0	0	-	-	-
+504	1744	gml_Object_obj_readable_plaque_2_Alarm_0	0	-	-	-
+505	1747	gml_Object_obj_goofyrock_Alarm_0	0	-	-	-
+508	1803	gml_Object_obj_candydish1_Alarm_0	1	-	-	-
+509	1820	choice from 508	0	0;1	global.flag[34] += 1	scr_itemget, 1
+510	1869	gml_Object_obj_napstablook1_Alarm_0	1	-	-	-
+511	1876	choice from 510	0	0	-	-
+514	1922	gml_Object_obj_smallweb_Alarm_0	1	-	-	-
+515	1928	choice from 514	0	0;1	global.gold -= 7;global.flag[59] += 7	scr_cost, 7;scr_itemget, 7
+516	1963	gml_Object_obj_bigweb_Alarm_0	1	-	-	-
+517	1969	choice from 516	0	0;1	global.gold -= 18;global.flag[59] += 18	scr_cost, 18;scr_itemget, 10
+518	2004	gml_Object_obj_ribbon_pickup_Alarm_0	0	-	global.flag[100] = 1	scr_itemget, 12
+519	2020	gml_Object_obj_blueswitch_1_Alarm_0;gml_Object_obj_greenswitch_1_Alarm_0;gml_Object_obj_redswitch_1_Alarm_0	1	-	-	-
+520	2026	choice from 519	0	0;1	global.flag[43] += 1	-
+521	2045	gml_Object_obj_blueswitch_1_Alarm_0;gml_Object_obj_greenswitch_1_Alarm_0;gml_Object_obj_redswitch_1_Alarm_0	1	-	-	-
+522	2051	choice from 521	0	0;1	global.flag[43] += 1;global.plot = 14;global.plot = 15;global.plot = 16	-
+523	2081	gml_Object_obj_knife_pickup_Alarm_0	0	-	global.flag[102] = 1	scr_itemget, 13
+524	2097	gml_Object_obj_readable_room1_Alarm_0;gml_Object_obj_sockdrawer_Alarm_0	1	-	-	-
+525	2103	choice from 524	0	0;1	-	-
+526	2116	gml_Object_obj_pie_pickup_Alarm_0	0	-	global.flag[103] = 2	scr_itemget, 11;scr_itemget, 63
+527	2152	gml_Object_obj_chairiel_Alarm_0	1	-	-	-
+528	2158	choice from 527;gml_Object_obj_chairiel_Alarm_0	1	0	global.plot = 19.1	-
+529	2185	choice from 528;gml_Object_obj_chairiel_Alarm_0	1	0	global.plot = 19.2	-
+530	2205	choice from 529;gml_Object_obj_chairiel_Alarm_0	1	1	global.plot = 19.3	-
+531	2233	choice from 530;gml_Object_obj_chairiel_Alarm_0	1	0;1	global.plot = 19.4;global.plot = 19.9	-
+532	2257	choice from 531	0	0;1	global.plot = 19.9	-
+540	2273	gml_Object_obj_papyrus8_Step_0	1	-	-	-
+541	2305	choice from 540	0	0;1	-	-
+544	2350	gml_Object_obj_papyrus8_Step_0	1	-	-	-
+545	2362	choice from 544	0	0;1	global.flag[67] = 0;global.flag[68] = 1	-
+547	2382	gml_Object_obj_townnpc_innlady_Alarm_0	1	-	-	-
+548	2408	choice from 547	0	0	global.flag[72] = 2;global.flag[72] = 1	-
+551	2472	gml_Object_obj_sans_room_Alarm_0	1	-	-	-
+552	2490	choice from 551	0	0	-	-
+556	2581	gml_Object_obj_papstove_Alarm_0	0	-	-	-
+557	2593	gml_Object_obj_booktable_Alarm_0	1	-	-	-
+558	2598	choice from 557	0	0	-	-
+559	2613	gml_Object_obj_papdoor_Alarm_0	1	-	-	-
+560	2639	choice from 559	0	0	-	-
+561	2649	gml_Object_obj_readable_room3_Alarm_0	1	-	-	-
+562	2665	choice from 561	0	0	-	-
+563	2680	gml_Object_obj_papyrus_hisroom_Alarm_0	1	-	-	-
+564	2695	choice from 563	0	0	-	-
+565	2712	gml_Object_obj_papmailbox_Alarm_0	1	-	-	-
+566	2717	choice from 565	0	0	-	-
+570	2757	gml_Object_obj_grillbynpc_sansdate_Step_0	1	-	-	-
+571	2764	choice from 570	0	0;1	global.flag[391] = 1;global.flag[391] = 2	-
+572	2781	gml_Object_obj_grillbynpc_sansdate_Step_0	1	-	-	-
+573	2786	choice from 572	0	0	-	-
+574	2806	gml_Object_obj_grillbynpc_sansdate_Step_0	1	-	-	-
+575	2811	choice from 574	0	0	-	-
+576	2825	gml_Object_obj_grillbynpc_sansdate_Step_0	1	-	-	-
+577	2829	choice from 576	0	0;1	-	-
+578	2852	gml_Object_obj_grillbynpc_sansdate_Step_0	1	-	-	-
+579	2858	choice from 578	0	-	-	-
+580	2861	gml_Object_obj_npc_room_Alarm_0	1	-	-	-
+581	2889	choice from 580	0	0;1	global.flag[84] = 2;global.flag[84] = 4;global.flag[84] = 5	-
+643	3758	gml_Object_obj_readable_room2_Alarm_0	1	-	-	-
+644	3762	choice from 643	0	1	-	-
+645	3771	gml_Object_obj_readable_room4_Alarm_0	1	-	-	-
+646	3775	choice from 645	0	1	-	-
+647	3784	gml_Object_obj_readable_room5_Alarm_0	1	-	-	-
+648	3788	choice from 647	0	1	-	-
+666	3813	gml_Object_obj_floweybattle1_Alarm_0	0	-	-	-
+667	3820	gml_Object_obj_floweybattle1_Step_0	0	-	-	-
+668	3825	gml_Object_obj_floweybattle1_Step_0	0	-	-	-
+669	3829	gml_Object_obj_floweybattle1_Alarm_1	0	-	-	-
+670	3834	gml_Object_obj_floweybattle1_Alarm_2	0	-	-	-
+671	3837	gml_Object_obj_floweybattle1_Alarm_3	0	-	-	-
+672	3841	gml_Object_obj_floweybattle1_Alarm_4	0	-	-	-
+673	3844	gml_Object_obj_floweybattle1_Alarm_8	0	-	-	-
+685	3941	gml_Object_obj_sans_room_Alarm_0	1	-	global.flag[380] += 1;global.flag[381] = 1	-
+686	3981	choice from 685	0	0;1	global.gold -= 30;global.flag[378] += 30;global.flag[379] += 1;global.flag[380] += 1	scr_cost, 30;scr_itemget, 38;scr_itemget, 39
+696	4156	gml_Object_obj_readable_room5_Alarm_0	1	-	-	-
+697	4161	choice from 696	0	0	-	-
+706	4315	gml_Object_obj_sign_room_Alarm_0	1	-	-	-
+707	4319	choice from 706	0	0;1	-	-
+714	4408	gml_Object_obj_readable_room4_Alarm_0	1	-	-	-
+715	4415	choice from 714	0	0;1	-	-
+744	4678	gml_Object_obj_bigweb_Alarm_0	1	-	-	-
+745	4684	choice from 744	0	0;1	global.gold -= 9999;global.flag[59] += 9999;global.flag[403] = 1	scr_cost, 9999;scr_itemget, 10
+746	4720	gml_Object_obj_smallweb_Alarm_0	1	-	-	-
+747	4726	choice from 746	0	0;1	global.gold -= 9999;global.flag[59] += 9999;global.flag[403] = 1	scr_cost, 9999;scr_itemget, 7
+748	4762	gml_Object_obj_smallfrog_Alarm_0	1	-	-	-
+749	4768	choice from 748	1	0;1	-	-
+750	4782	choice from 749	0	0;1	global.flag[22] = 1	-
+751	4793	gml_Object_obj_smallfrog_Alarm_0	1	-	-	-
+752	4798	choice from 751	0	0;1	global.flag[22] = 2	-
+753	4815	gml_Object_obj_smallfrog_Alarm_0	0	-	-	-
+770	4929	gml_Object_obj_dogboat_thing_Step_0	1	-	-	-
+771	4942	choice from 770	1	0;1	-	-
+772	4965	choice from 771	0	0;1	global.flag[459] = 1;global.flag[459] = 2;global.flag[459] = 3	-
+780	4994	gml_Object_obj_readable_room1_Alarm_0	1	-	-	-
+781	5006	choice from 780	0	0	global.flag[490] = 1	-
+827	5458	gml_Object_obj_readable_room5_Alarm_0	1	-	-	-
+828	5463	choice from 827	0	0;1	-	-
+829	5489	gml_Object_obj_readable_room3_Alarm_0	1	-	-	-
+830	5503	choice from 829	0	0;1	global.gold -= 25;global.flag[495] += 1	scr_cost, 25;scr_itemget, 58
+845	5750	gml_Object_obj_readable_room4_Alarm_0	1	-	-	-
+846	5755	choice from 845	1	0	-	-
+847	5767	choice from 846	0	0	-	-
+853	5804	gml_Object_obj_iceroom_dog_Alarm_0	1	-	-	-
+854	5809	choice from 853	0	0	-	-
+860	5826	gml_Object_obj_knock_room_Alarm_5	0	-	-	-
+862	5869	gml_Object_obj_knock_room_Alarm_5	0	-	-	-
+864	5912	gml_Object_obj_knock_room_Alarm_5	1	-	-	-
+865	5922	choice from 864	0	0;1	global.flag[264] = 1	scr_itemcheck(38;scr_itemcheck(39;scr_itemcheck(28;scr_itemcheck(29;scr_itemcheck(30;scr_itemcheck(31;scr_itemcheck(32;scr_itemcheck(33;scr_itemcheck(34;scr_itemget(62
+900	6148	gml_Object_obj_otherphonecall_Step_0	1	-	-	-
+901	6154	choice from 900	0	0	-	-
+950	6166	gml_Object_obj_readable_room5_Alarm_0	1	-	global.flag[295] = 3;global.flag[295] = 4;global.flag[295] = 5	-
+951	6210	choice from 950	0	0;1	global.gold -= 1;global.flag[292] += 1;global.flag[294] += 1;global.flag[295] = 1	-
+952	6259	gml_Object_obj_npc_room_Alarm_0	1	-	-	-
+953	6263	choice from 952	0	0;1	global.flag[296] = 1	-
+955	6275	gml_Object_obj_readable_room5_Alarm_0	1	-	-	-
+956	6282	choice from 955	0	0;1	-	-
+960	6307	gml_Object_obj_npc_room_Alarm_0	1	-	-	-
+961	6311	choice from 960	0	0;1	global.flag[292] += 1;global.gold -= 1	-
