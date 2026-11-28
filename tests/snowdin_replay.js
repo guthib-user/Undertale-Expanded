@@ -171,4 +171,3 @@ for (const row of spec) {
     g.msg=[];const end=c.scr_ue_dialog(row.n,0);copy(g.msg.slice(0,end));
     check(end===row.pages.length && row.pages.every((p,i)=>c.mystring[i].includes(p)), "catalogue D"+row.n);
 }
-if (typeof print === "function") print("PASS " + count + " chapter assertions"); else console.log("PASS " + count + " chapter assertions");

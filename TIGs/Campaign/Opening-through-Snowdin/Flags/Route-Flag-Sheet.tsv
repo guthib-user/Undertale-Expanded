@@ -1,0 +1,20 @@
+key	scope	write condition	consumer / boundary
+tor.asked_stay	Toriel	Phone handoff in room 11, Stay a bit, acknowledge R42	Her bedroom welcome in room 34 appends R44. Toriel heard the request herself.
+tor.ready	Toriel	Phone handoff, I'm ready, acknowledge R43	Bedroom welcome R45. Original phone grant and leave sequence run in both branches.
+dust.{room}.{tier}	Place	Resolved lethal hit for the live slot in an eligible encounter room, first unset tier 1 through 3	New battle entrance in that room reads tier 1 or 3. Individual speech reads tier 3 or immediate personal danger. Never reconstruct a location from regional totals.
+pair.dead.{husband,wife}	World	Native married canine defeat with killed=1, lethal HP and resolved damage frame	Removes only that person from ordinary Grillby's occupancy. A world outcome gives no survivor a belief.
+pair.spared.{husband,wife}	World	Named living actor resolves native MERCY in the married encounter	Overrides the shared flag 53 for that seat. Reconstruct neither individual outcome from old flag 53.
+dog.saw_husband_die	Dogaressa	In the same battle, alive and present when Dogamy is killed	During battle she objects. If she then survives, she recognizes the player in the bar.
+dog.saw_wife_die	Dogamy	In the same battle, alive and present when Dogaressa is killed	Reciprocal response. A witness receipt alone cannot repopulate Grillby's.
+posts.told.{2,3,4,5}	Individual bar patron	Ask about a missing post and finish R15. Suffix 2 Doggo, 3 Dogamy, 4 Dogaressa, 5 other patron	Only that patron remembers on the next Ask. Source of the claim is the player.
+pap.told_posts	Papyrus	Tell him during the eligible call, finish R03	He can repeat what he was told and withhold the guards' locations. He has no knowledge of their deaths from this.
+pap.call_finished	Player / Papyrus	Finish R02, R04, R05 or R29	End the automatic call for this timeline. Optional ordinary calls remain available.
+pap.sent_report	Papyrus / voicemail	Choose Send word and finish R29	Allows the next eligible chase controller to play the message. This alone gives Undyne no knowledge.
+undyne.heard_report	Undyne	Acknowledge her order R31 during a chase reveal	Prevents repeating the dispatch. The delivering scene delays its first spear generator alarm by 30 game steps.
+kid.heard_worry	Monster Kid	Ask about Your fear, finish R18	Kid lowers their voice by the waterfall and offers to walk with the player.
+kid.asked_slow	Monster Kid	Accept Slow down in the later walk exchange, finish R46	Kid agrees to stop. Durable record for future scenes.
+kid.walk_together	Monster Kid	Choose Keep up, finish R47	Kid agrees to walk together. Durable record for future scenes.
+library.note	Librarian	Choose Leave note, finish R22	Desk attendant remembers the posted note on a later visit. No recipient has read it yet.
+sans.asked_help	Sans	Ask about Tough going, finish R34 or R36	Sans can see current injury and remembers being asked when you come back.
+echo.wait	Save-point Echo Flower	Speak Wait here and finish R38	Replaces echo.ahead only upon delivery. Listen plays back R40 at this specific flower.
+echo.ahead	Save-point Echo Flower	Speak Go ahead and finish R39	Replaces echo.wait only upon delivery. Listen plays back R41.

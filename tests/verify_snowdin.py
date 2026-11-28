@@ -9,6 +9,7 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+from route_reactions import body as route_body
 from build_snowdin import VISIBLE, catalogue, fields, gml, run, table, wrap
 
 
@@ -20,12 +21,15 @@ def verify(directory=None):
     for name in ("arrival", "pap_door", "facade", "nicecreamguy", "kids", "nicesnowman",
                  "visitor", "solo_delivery", "start", "smallweb", "sans_station"):
         scripts[name] = gml(name)
+    scripts["chase_event"] = route_body("chase")
+    scripts["flowey_ack"] = route_body("flowey_ack")
     spec = [{"n": int(r["id"][1:]), "event": r["event"], "wants": fields(r["requires_all"]), "pages": wrap(r)}
             for r in table("Dialogue/English.tsv") if int(r["id"][1:]) in VISIBLE]
     js = shutil.which("gjs") or shutil.which("node")
     if not js:
         raise RuntimeError("Install GJS or Node.js.")
     harness = Path(__file__).with_name("snowdin_replay.js").read_text()
+    harness += "\n" + Path(__file__).with_name("route_replay.js").read_text()
     with tempfile.TemporaryDirectory() as tmp:
         test = Path(tmp) / "run.js"
         test.write_text("const scripts = " + json.dumps(scripts) + ";\nconst events = " +

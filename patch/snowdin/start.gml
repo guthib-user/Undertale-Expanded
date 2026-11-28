@@ -5,3 +5,4 @@ if (variable_global_exists("ue_run"))
 global.ue_run = ds_map_create();
 global.ue_last_room = -1;
 global.ue_arrived_from = -1;
+global.ue_offer_topic = 0;

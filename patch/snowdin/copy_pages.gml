@@ -1,3 +1,4 @@
+scr_ue_offer();
 // Called in the writer that owns mystring, after the native scene chose its pages.
 var out = 0;
 ue_timed_slot = -1;

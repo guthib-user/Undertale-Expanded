@@ -16,7 +16,24 @@ The launcher mounts the copied game read-only and gives the runner a writable ho
 UE_PLAYTEST_PROFILE="$PWD/build/snowdin-second-run" ./build/Undertale-Expanded-Snowdin/Play.sh
 ```
 
-## Things you can try
+## Continue a run that spared Papyrus in the fog
+
+Fully exit the running game, relaunch the same copy and choose **Continue**. On an English save with the open-arms Papyrus battle recorded, Papyrus alive and his number unlocked, stand outside a menu at the grass save point (room 86) or on the approach before the first spear chase (room 91). The phone rings after 24 free game steps. This also works with a save made by the previous playtest. A fresh run can see the new fog farewell without his number.
+
+| Where | Input | Consequence |
+|---|---|---|
+| Papyrus calls in Waterfall | **Answer → Tell him → Send word** | He remembers your decision in the fog. You can tell him about the posts you passed. With permission, he leaves a message for Undyne. At the next eligible chase reveal you hear her dispatch a patrol. The first spear volley starts 30 steps later while she listens. Subsequent volleys use native timing. |
+| Same call | **Let it ring**, **Stay quiet**, or **Keep private** | Ringing out ends this call. Silence gives Papyrus no report. Keeping it private lets him recall what you told him while Undyne pursues on her regular timing. |
+| Bridge out of the Ruins tutorial | Read Toriel's phone handoff and choose **Stay a bit** or **I'm ready** | Toriel answers in person. Later, when she shows you your bedroom, she remembers which answer she heard. |
+| Sans on his shift, Papyrus in person or by phone, four Grillby's patrons, the library desk, and Monster Kid | Choose **Talk** or **Ask** when the character is available. Ask opens two contextual subjects. | The native talk remains available. Sans can notice a visibly injured player. Kid can keep your confidence. The librarians and bar patrons remember their own conversations. Native special scenes, unavailable phones and higher-priority existing choices still take precedence. |
+| Ordinary battles in the Ruins and Snowdin | Defeat a monster, then meet another in the **same room**. Try three kills in one room and let Chilldrake speak. | The opening status notices stirred dust. Chilldrake can ask you not to hurt them. An injured Chilldrake or Whimsun with evidence of earlier violence can leave after the attack without paying kill rewards. Another room has its own history. Old saves retain known world facts, with no invented trail of dust. |
+| Snowdin patrol | Kill Doggo before meeting the married pair. In the pair fight, kill one, attempt **Spare**, then try **Spare** again the following turn. | They call for the missing sentry. A bereaved partner objects, then asks for a way through. Let the survivor go and their seat at Grillby's is occupied, with an empty chair for their partner. Killing both leaves both seats empty. |
+| Echo Flower at the save point after the first chase (room 94) | **Listen** to hear what's already there. **Speak** and pick a phrase. Later, talk to that flower again. | Only this flower repeats your words. A second recording replaces the first once you finish speaking. |
+| Waterfall walk with Monster Kid | If you told Kid you were afraid, listen for the quieter greeting. Otherwise read through Kid's remarks and choose how to walk together. | Kid follows through on their promise, or responds to your request to slow down or keep up. |
+
+The [route dialogue](../../../patch/route/dialogue.tsv), [route flag sheet](../../Campaign/Opening-through-Snowdin/Flags/Route-Flag-Sheet.tsv) and [native event bindings](../../../tools/route_reactions.py) document the implemented paths. Save files keep the original chapter trailer. Room evidence has three saturating boolean keys per site. During battle a single opponent tracks the highest fear response spoken, a pending departure, or the turn and HP at which it received a mercy offer. Temporary writer and battle fields expire with their owning instances.
+
+## Other things you can try
 
 | Place | Player action | Difference to look for |
 |---|---|---|
@@ -30,7 +47,7 @@ UE_PLAYTEST_PROFILE="$PWD/build/snowdin-second-run" ./build/Undertale-Expanded-S
 | Town children | Hear Monster Kid's striped-shirt conversation and invite them on a return talk. Walk east into the slime family's street. Talk to the daughter twice and let her pick the game. Try the same choice without inviting Kid. | The daughter gets her turn either way. A nearby father and visiting Kid can answer independently. Kid's later bridge line needs Kid's own witness receipt. |
 | Multi-monster battles | Repeat a qualifying ACT on the same opponent, then compare with acting on a different opponent of the same species. In a mixed encounter, compare a lethal hit on Jerry with one on another monster. | ACT memory belongs to one battle instance. A survivor can watch an empty spot. Jerry gets a distinct response. In the married dogs' fight the surviving spouse can receive a different line when their native solitary response plays. Selecting a battle command remains available during status text. |
 | A route-adjacent Sans | Return to the first station during Sans's shift with earlier qualifying regional violence. Choose **Look** and hold still facing him. Try moving or turning away. | After 24 uninterrupted game steps with mutual sight, Sans comments on the stare. He answers differently on a repeat. He can only respond while present. |
-| Fog and Waterfall | Visit the town and optional side rooms before taking the east exit from the fog. | The arrival in Waterfall closes new early-chapter additions on backtracking. Facts already learned remain in the run trailer for future readers. |
+| Fog and Waterfall | Visit the town and optional side rooms before taking the east exit from the fog. | The arrival closes the original chapter dispatcher. The route conversations and room-specific battle evidence have explicit readers across that boundary. |
 
 ## How this build implements the catalogue
 
@@ -62,7 +79,11 @@ python3 TIGs/Campaign/Opening-through-Snowdin/verify_spec.py
 python3 -m unittest discover -s tests -v
 ```
 
-## Verification record · 28 November 2026
+## Route update verification · 28 November 2026
+
+The builder compiled or modified 95 entries after the original Toriel patch, then reopened and decompiled them. The rehearsal passed 420 assertions covering the prior chapter and the new conversations, checkpoint migration, privacy, room-local danger, surviving spouse, flight, overwritten echo and Flowey's final input. The behavior tests use simulated engine primitives. Text layout, portraits, real input timing and a complete graphical route playthrough still need an in-game pass.
+
+## Previous build verification · 28 November 2026
 
 | Check | Result |
 |---|---|

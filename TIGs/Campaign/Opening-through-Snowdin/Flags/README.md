@@ -1,5 +1,7 @@
 # Flag sheet and native state ownership
 
+The [route flag sheet](Route-Flag-Sheet.tsv) tracks the implemented Ruins handoff, patrol, room evidence, individual canine outcomes and Waterfall branches.
+
 [Mod flag sheet](Mod-Flag-Sheet.tsv) is the editable schema. [Hooks](../Bindings/Hooks.tsv) identify concrete native code entries. [Receipts](../Bindings/Receipts.tsv) map an acknowledged source page or committed action to a fact. [English](../Dialogue/English.tsv) gives the guards, speaker, precedence and additional writes for each variant. A blank consumer means a fact is a continuity export or a world-effect input documented in the scene guide. It never implies a general-purpose NPC query.
 
 | Column | Implementation meaning |

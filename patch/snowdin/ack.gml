@@ -13,7 +13,12 @@ while (keys != "")
         if (instance_exists(subject))
             variable_instance_set(subject, string_replace_all(key, ".", "_"), 1);
     }
-    else ds_map_set(global.ue_run, key, 1);
+    else
+    {
+        if (key == "echo.wait") ds_map_delete(global.ue_run, "echo.ahead");
+        if (key == "echo.ahead") ds_map_delete(global.ue_run, "echo.wait");
+        ds_map_set(global.ue_run, key, 1);
+    }
     if (split == 0) break;
     keys = string_delete(keys, 1, split);
 }

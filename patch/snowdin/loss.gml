@@ -1,8 +1,5 @@
 // Called before native defeat clears the victim's slot. Only a resolved damage arm qualifies.
-if (room != room_battle || !scr_ue_active() || global.ue_last_room < 4 || global.ue_last_room > 81) exit;
-if (!(global.battlegroup >= 4 && global.battlegroup <= 18) && global.battlegroup != 25 &&
-    !(global.battlegroup >= 30 && global.battlegroup <= 36) &&
-    !(global.battlegroup >= 120 && global.battlegroup <= 134)) exit;
+if (!scr_ue_field()) exit;
 if (killed != 1 || global.monsterinstance[myself] != id || global.hurtanim[myself] != 2 ||
     global.monsterhp[myself] > 0 || takedamage <= 0 || variable_instance_exists(id, "ue_loss_handled")) exit;
 ue_loss_handled = 1;

@@ -1,0 +1,45 @@
+id	speaker	key	pages
+1	Papyrus	-	I KEPT THINKING ABOUT THE FOG.|I HAD MY ARMS OPEN.|YOU COULD HAVE HIT ME. YOU DIDN'T.
+2	Papyrus	pap.call_finished	YOU CAN HANG UP WHENEVER YOU LIKE.|I JUST WANTED TO HEAR WHOEVER WAS ON THE OTHER END.
+3	Papyrus	pap.told_posts	WHICH POSTS?|... ALL RIGHT. I'LL CHECK THEM MYSELF.|THANK YOU FOR TELLING ME WHERE TO START.
+4	Papyrus	pap.call_finished	THEN WE CAN BE QUIET FOR A SECOND.|...|THERE. WE ARE BOTH EXCELLENT AT IT.
+5	Narrator	pap.call_finished	(The phone goes quiet.)
+6	Papyrus	-	I WAS SCARED TOO.|I KEPT MY ARMS OUT BECAUSE I WANTED YOU TO HAVE TIME TO DECIDE.
+7	Papyrus	-	I REMEMBER WHAT YOU TOLD ME ABOUT THE POSTS.|IF YOU NEED DIRECTIONS, I'LL GIVE YOU THE PATH.|I'M KEEPING THE GUARDS' POSITIONS TO MYSELF.
+9	Papyrus	-	YOU CAN ALWAYS ASK ME ABOUT A PUZZLE.|IT'S NICE WHEN SOMEBODY WAITS FOR THE ANSWER.
+10	Resident	-	They have seats here. I can tell when someone's late.|I couldn't tell you what kept them.
+11	Doggo	-	Two collars. Different jingles. I can tell them apart from the kitchen.|Haven't heard either one come in.
+12	Dogamy	-	We meet here after patrol. That's the arrangement.|I'm keeping this seat open.
+13	Dogaressa	-	(I listen for the scrape of his chair before I sit down.)
+14	Resident	-	They usually come together. If one comes in first, we leave the other seat open.
+15	Resident	posts.told.{speaker}	You saw empty posts on the way in?|I'll leave word here in case somebody comes asking.
+16	Resident	-	I remember. You were the one who asked us to check the road.|Nobody's brought me an answer yet.
+18	Monster Kid	kid.heard_worry	You're scared of her? For real?|Okay. I won't yell your name when she goes by.
+19	Monster Kid	-	I remembered. Didn't shout once.|Man, whispering takes a LOT of effort.
+20	Monster Kid	-	She wears all that armor and I can STILL tell it's her walking.|You just gotta listen for the floor.
+21	Librarian	-	If you're looking for a person, leave a note at the desk.|Books are easy. They have numbers.
+22	Librarian	library.note	Here. I'll put your note where somebody coming off shift can read it.|Leave the bottom corner sticking out. That's how I know it's new.
+23	Librarian	-	Your note is still here. I'll let the next shift know to leave it up.
+24	Papyrus	-	I HAVE ONE MORE THING TO SAY BEFORE YOU GO.|THANK YOU FOR STOPPING.|I DIDN'T KNOW IF YOU WOULD.
+25	Resident	-	Try the road back toward the sentries. If you see anybody on shift, ask them yourself.
+26	Dogamy	-	I saw her go down. I know who was beside her.|Leave that chair where it is.
+27	Dogaressa	-	(I was standing beside him.)|(Give me a little room.)
+28	Papyrus	-	I LIKE GETTING CALLS WHEN NOTHING IS WRONG, TOO.|IT GIVES ME A CHANCE TO PRACTICE ANSWERING THEM.
+29	Papyrus	pap.sent_report|pap.call_finished	UNDYNE? IT'S PAPYRUS. THE SENTRY POSTS NEED CHECKING.|PLEASE HAVE SOMEBODY CALL ME FROM THE ROAD.|... I ALWAYS SAY PLEASE TO THE ANSWERING MACHINE.
+30	Narrator	-	(Something crackles inside the armor.)|(You hear Papyrus's voice asking for a patrol to check the road.)
+31	Undyne	undyne.heard_report	Check those posts. Get back to me when you've SEEN who's there.|Hang on. Let me hear you say that back.
+32	Monster Kid	-	Yo. Over here.|I said I'd keep my voice down. C'mon. You can walk next to me.
+33	Sans	-	my brother leaves his puzzles up until somebody solves them.|i tried going around once. next day the puzzle was wider.
+34	Sans	sans.asked_help	hey. sit a minute. you're leaning on my counter.|take your time. i'm on break anyway.
+35	Sans	-	looking steadier there, kid.|you can still sit down.
+36	Sans	sans.asked_help	tough walk? you can hang around here if you want.|believe me, this job can be done sitting down.
+38	Narrator	echo.wait	(You lean in and say, 'Wait for me here.')
+39	Narrator	echo.ahead	(You lean in and say, 'Go on ahead.')
+40	Echo Flower	-	Wait for me here.
+41	Echo Flower	-	Go on ahead.
+42	Toriel	tor.asked_stay	Of course. Come here.|There. Now, which button calls me?|Yes. You have it.
+43	Toriel	tor.ready	You have already found my number.|My, that was quick. I had better learn to answer just as quickly.
+44	Toriel	-	I will be just down the hall. You can call out from here.|Although I suppose you could still telephone me.
+45	Toriel	-	You found your way. Would you like a minute to look around?|I remember how quickly you figured out the phone.
+46	Monster Kid	kid.asked_slow	Oh. Yeah. We can stop here a sec.|You pick when we go.
+47	Monster Kid	kid.walk_together	Okay! If I fall on my face, you'll know you caught up.
