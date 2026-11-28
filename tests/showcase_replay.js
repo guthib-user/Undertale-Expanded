@@ -1,0 +1,22 @@
+// Load the exported native save layout and trailing keys through the archive's own reader.
+reset();
+check(tour[0] === "TOUR" && Number(tour[1]) === 3 && Number(tour[11]) === 1, "title and kill count");
+g.flag = tour.slice(30,542).map(Number);
+g.plot = Number(tour[542]);
+c.room = Number(tour[547]);
+c.scr_ue_load({lines:tour, index:549});
+check(c.room === 68 && g.plot === 101 && g.flag[203] === 1 && g.ue_run.size === 6, "Snowdin checkpoint");
+check(!has("pap.refused") && !has("sans.knows_refusal") && !has("world.crossed"), "tour decisions start open");
+c.con=0;c.scr_ue_pap_door();check(g.msc === 9000, "door offers the player's decision");
+choice(9001,1);ackAll();choice(9003,1);ackAll();
+check(has("pap.refused") && has("pap.doorheard") && has("pap.apology") && !has("sans.knows_refusal"), "private apology");
+g.ue_last_room=c.room;c.room=73;c.scr_ue_arrival();
+check(has("sans.knows_refusal") && c.scr_ue_seat("husband") && !c.scr_ue_seat("wife"), "report and separate bar seats");
+check(c.scr_ue_chat_line("dogamy",3)==="Her chair" && cleanWords(c.scr_ue_chat_line("dogamy",5)).includes("You were there"), "Dogamy's own evidence");
+check(c.scr_ue_chat_line("doggo",3)==="Guard duty" && c.scr_ue_chat_line("doggo",6)==="Blue hits", "ordinary guard topics");
+c.room=74;
+check(has("chat.met.comic") && has("chat.asked.comic") && c.scr_ue_chat_line("comic",6)==="The paper", "known cartoonist");
+c.room=68;c.scr_ue_facade();check(g.msc===9008,"the clinking plate");
+choice(9009,1);ackAll();check(has("sans.place"),"Sans answered through the door");
+const tourResult="PASS Snowdin showcase checkpoint, seats, conversations, apology and plate";
+if(typeof print==="function") print(tourResult); else console.log(tourResult);

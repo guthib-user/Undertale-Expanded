@@ -9,6 +9,7 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+from snowdin_showcase import checkpoint
 from conversations import read_table
 from route_reactions import body as route_body
 from build_snowdin import VISIBLE, catalogue, fields, gml, run, table, wrap
@@ -33,6 +34,9 @@ def verify(directory=None):
     harness += "\n" + Path(__file__).with_name("route_replay.js").read_text()
     harness += "\nconst voices = " + json.dumps(read_table("voices.tsv")) + ";\n"
     harness += Path(__file__).with_name("conversation_replay.js").read_text()
+    showcase = checkpoint()["file0"].decode("ascii").splitlines()
+    harness += "\nconst tour = " + json.dumps(showcase) + ";\n"
+    harness += Path(__file__).with_name("showcase_replay.js").read_text()
     with tempfile.TemporaryDirectory() as tmp:
         test = Path(tmp) / "run.js"
         test.write_text("const scripts = " + json.dumps(scripts) + ";\nconst events = " +
