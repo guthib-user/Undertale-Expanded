@@ -13,9 +13,9 @@ import textwrap
 from collections import defaultdict
 
 if __package__:
-    from . import route_reactions
+    from . import conversations, route_reactions
 else:
-    import route_reactions
+    import conversations, route_reactions
 
 ROOT = Path(__file__).resolve().parents[1]
 SPEC = ROOT / "TIGs/Campaign/Opening-through-Snowdin"
@@ -85,9 +85,10 @@ def catalogue():
     known.update("world.crossed pap.tip flowey.tip sans.knows_refusal flowey.knows_refusal flowey.advice pap.ownanswer vendor.claimed dog.saw_husband_die dog.saw_wife_die".split())
     known = {key for key in known if not key.startswith("fight.") and key != "flowey.firstmiss"}
     route_scripts, route_keys, route_receipts = route_reactions.compile_dialogue()
-    known.update(route_keys)
+    chat_scripts, chat_keys, chat_receipts = conversations.catalog()
+    known.update(route_keys | chat_keys)
     source = [f"case {events[event]}: return {q('|'.join(keys))};" for event, keys in receipts.items()]
-    source.extend(route_receipts)
+    source.extend(route_receipts + chat_receipts)
     pages, options = [], []
     for n, row in rows.items():
         lines = wrap(row)
@@ -117,6 +118,8 @@ def catalogue():
         options.append(f"case {events[event]}: " + " ".join(arms) + " break;")
     scripts = {k: gml(k) for k in ["ack", "admit_choice", "choice", "copy_pages", "prompt", "tag", "kid_offer", "joke_prompt", "gaze", "turnline", "loss", "load", "save"]}
     scripts.update(route_scripts)
+    scripts.update(chat_scripts)
+    scripts["load"] = scripts["load"].replace("repeat (256)", f"repeat ({len(known)+1})")
     # These lines are privately exchanged. Their exact utterance and participants live in the catalogue.
     private = []
     for row in table("Dialogue/English.tsv"):
@@ -197,7 +200,7 @@ def build(cli, game, out, libs=None):
                                ("Script_scr_msgup", "n = 0; global.msg[n] != \"%%%\"; n += 1")]:
             change(name, "for (" + iterator + ")\n{\n    mystring[n] = global.msg[n];\n}", "scr_ue_copy_pages();")
         execute = "script_execute(SCR_TEXT, global.msc);"
-        change("Script_scr_msgup", execute, "if (!scr_ue_topic_choice() && !scr_ue_choice()) " + execute)
+        change("Script_scr_msgup", execute, "if (!scr_ue_chat_choice() && !scr_ue_topic_choice() && !scr_ue_choice()) " + execute)
         change("Object_obj_base_writer_Other_10", None, route_reactions.body("flowey_ack") + "\nif (halt == 1 || halt == 2 || halt == 4) scr_ue_ack();")
         percent = 'else if (ch == "%")\n    {'
         change("Object_obj_base_writer_Draw_0", percent, percent + "\n        scr_ue_ack();")
@@ -244,6 +247,7 @@ def build(cli, game, out, libs=None):
         for actor in ("nicecreamguy", "smallweb", "nicesnowman"):
             prepend("Object_obj_" + actor + "_Alarm_0", actor)
         route_reactions.bind(change)
+        conversations.bind(change)
 
         def dump(archive, names, label):
             folder = work / label

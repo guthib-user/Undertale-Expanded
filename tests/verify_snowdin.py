@@ -9,6 +9,7 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+from conversations import read_table
 from route_reactions import body as route_body
 from build_snowdin import VISIBLE, catalogue, fields, gml, run, table, wrap
 
@@ -30,6 +31,8 @@ def verify(directory=None):
         raise RuntimeError("Install GJS or Node.js.")
     harness = Path(__file__).with_name("snowdin_replay.js").read_text()
     harness += "\n" + Path(__file__).with_name("route_replay.js").read_text()
+    harness += "\nconst voices = " + json.dumps(read_table("voices.tsv")) + ";\n"
+    harness += Path(__file__).with_name("conversation_replay.js").read_text()
     with tempfile.TemporaryDirectory() as tmp:
         test = Path(tmp) / "run.js"
         test.write_text("const scripts = " + json.dumps(scripts) + ";\nconst events = " +

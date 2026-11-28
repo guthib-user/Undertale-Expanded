@@ -60,3 +60,8 @@ Apply the same principle to music and silence, sound effects, and text and speec
 | 2026-11-26 | Added proportional consequences, shared outcomes, relationship-based exceptions, and reactions to meaningful absence. Established relationship research as a basis for branch design. |
 | 2026-11-26 | Applied proportional consequences explicitly to any meaningful interaction. Added visible player condition and demeanor, reactions during incomplete or aborted routes, and character motives and emotions. |
 | 2026-11-26 | Made presentation follow character behavior and scene events across visuals, music, sound, and text or speech effects. |
+
+
+## Speaking to an individual
+
+A character the player can approach should offer a choice of what to discuss and acknowledge a second visit. Write what that particular person wants to talk about, what they can help with, and what they do when the player shows sustained interest. Gestures and silence are valid character-specific answers. A practical hint stays available when it is relevant, including after a personal conversation. Listening, asking for help, and consenting to a sale, fight, visit, or ride are distinct player actions. Apply these rules to newly introduced speakers and check their reachable input paths in the [walk-up conversation guide](TIGs/GameMaker/Linux-v1.08/Overworld-Conversations.md).

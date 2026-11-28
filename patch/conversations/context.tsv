@@ -1,0 +1,32 @@
+key	when	field	text
+toriel	room == 8	reminder	Switches
+toriel	room == 8	information	Look for the switch I have marked for you. Stand beside it, face it, and press it.
+toriel	room == 9	reminder	The dummy
+toriel	room == 9	information	Walk up to the dummy and start the encounter. Choose ACT, then Talk. You may leave it standing.
+toriel	room == 10	reminder	The spikes
+toriel	room == 10	information	Stay beside me. I can show you the safe route across the spikes.
+toriel	room == 33	reminder	Leaving
+toriel	room == 33	information	If there is something serious on your mind, tell me while I am sitting here. I will listen.
+papyrus	ds_map_exists(global.ue_run,"pap.refused")	hello	I CAN TALK FROM HERE.
+papyrus	ds_map_exists(global.ue_run,"pap.refused")	again	I REMEMBER OUR CONVERSATION. MY ANSWER ABOUT THE VISIT IS THE SAME.
+papyrus	ds_map_exists(global.ue_run,"pap.refused")	ask	Your visit
+papyrus	ds_map_exists(global.ue_run,"pap.refused")	answer	I LIKE HAVING COMPANY THAT WANTS ME THERE TOO. TODAY I WOULD LIKE THE HOUSE TO MYSELF.
+papyrus	ds_map_exists(global.ue_run,"pap.refused")	followup	YES, YOU MAY STILL ASK ME A QUESTION AT THE DOOR. WE ARE DOING IT NOW!
+papyrus	scr_ue_contact()	hello	OH! I WAS THINKING ABOUT WHAT HAPPENED IN THE FOG.
+papyrus	scr_ue_contact()	again	YES. I STILL WANT TO TALK TO YOU.
+papyrus	scr_ue_contact()	ask	The fog
+papyrus	scr_ue_contact()	answer	I REMEMBER HOLDING MY ARMS OUT. FOR A MOMENT I COULD HEAR MY GLOVES CREAK.
+papyrus	scr_ue_contact()	followup	I WAS GLAD WHEN YOU STOPPED. I WANTED YOU TO HEAR ME SAY THAT.
+dogamy	ds_map_exists(global.ue_run,"dog.saw_wife_die")	hello	I remember you. Stand on that side of the table.
+dogamy	ds_map_exists(global.ue_run,"dog.saw_wife_die")	again	I asked you to stay on that side.
+dogamy	ds_map_exists(global.ue_run,"dog.saw_wife_die")	ask	Her chair
+dogamy	ds_map_exists(global.ue_run,"dog.saw_wife_die")	answer	I'm leaving it out. She used to hook a foot under the rung.
+dogamy	ds_map_exists(global.ue_run,"dog.saw_wife_die")	followup	You were there. You know why I want it left alone.
+dogaressa	ds_map_exists(global.ue_run,"dog.saw_husband_die")	hello	(I recognize those steps. That's close enough.)
+dogaressa	ds_map_exists(global.ue_run,"dog.saw_husband_die")	again	(I heard you come back.)
+dogaressa	ds_map_exists(global.ue_run,"dog.saw_husband_die")	ask	His chair
+dogaressa	ds_map_exists(global.ue_run,"dog.saw_husband_die")	answer	(Every time it moves, I turn my head.)
+dogaressa	ds_map_exists(global.ue_run,"dog.saw_husband_die")	followup	(Leave it there. I can move it myself when I want to.)
+kid	ds_map_exists(global.ue_run,"kid.heard_worry")	again	Yo. Just us. I remembered to keep it down.
+sans	global.hp > 0 && global.hp * 3 <= global.maxhp	hello	hey. catch your breath a sec. i can hear you fine from there.
+nicecream	global.hp > 0 && global.hp * 3 <= global.maxhp && ds_map_exists(global.ue_run,"vendor.offered")	again	Hey, easy there. Want to talk about that Nice Cream?

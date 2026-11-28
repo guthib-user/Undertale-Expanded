@@ -16,6 +16,10 @@ The launcher mounts the copied game read-only and gives the runner a writable ho
 UE_PLAYTEST_PROFILE="$PWD/build/snowdin-second-run" ./build/Undertale-Expanded-Snowdin/Play.sh
 ```
 
+## Speak to someone
+
+Face a character and press confirm. **Ask** opens two subjects. Finish the personal answer, choose **More**, and ask it again for a follow-up. The practical subject is always available. Choose the regular action to use the character's native dialogue, shop, puzzle or service. For an easy check, ask Grillby about the counter twice or ask the innkeeper about her beds before booking. [Conversation inventory and playtest checks](Overworld-Conversations.md)
+
 ## Continue a run that spared Papyrus in the fog
 
 Fully exit the running game, relaunch the same copy and choose **Continue**. On an English save with the open-arms Papyrus battle recorded, Papyrus alive and his number unlocked, stand outside a menu at the grass save point (room 86) or on the approach before the first spear chase (room 91). The phone rings after 24 free game steps. This also works with a save made by the previous playtest. A fresh run can see the new fog farewell without his number.
